@@ -4,6 +4,12 @@
 
 ## Cartas Paulinas
 
+* [Carta a los Romanos](cartas-paulinas/carta-a-los-romanos.md)
+* [1ra Carta a los Corintios](cartas-paulinas/1ra-carta-a-los-corintios.md)
+* [2da Carta a los Corintios](cartas-paulinas/2da-carta-a-los-corintios.md)
+* [Carta a los Gálatas](cartas-paulinas/carta-a-los-galatas.md)
+* [Carta a los Efesios](cartas-paulinas/carta-a-los-efesios.md)
+* [Carta a los Filipenses](cartas-paulinas/carta-a-los-filipenses.md)
 * [Carta a los Colosenses](cartas-paulinas/carta-a-los-colosenses/README.md)
   * [La Carta a los Colosenses: Introducción General](cartas-paulinas/carta-a-los-colosenses/la-carta-a-los-colosenses-introduccion-general.md)
   * [1:1-2 Saludos de Pablo](cartas-paulinas/carta-a-los-colosenses/1-1-2-saludos-de-pablo.md)
@@ -15,6 +21,8 @@
   * [3:18-4:1 Instrucciones para las familias cristianas](cartas-paulinas/carta-a-los-colosenses/3-18-4-1-instrucciones-para-las-familias-cristianas.md)
   * [4:2-6 Aliento para orar](cartas-paulinas/carta-a-los-colosenses/4-2-6-aliento-para-orar.md)
   * [4:7-18 Instrucciones finales y saludos de Pablo](cartas-paulinas/carta-a-los-colosenses/4-7-18-instrucciones-finales-y-saludos-de-pablo.md)
+* [1ra Carta a los Tesalonicenses](cartas-paulinas/1ra-carta-a-los-tesalonicenses.md)
+* [2da Carta a los Tesalonicenses](cartas-paulinas/2da-carta-a-los-tesalonicenses.md)
 * [1ra Carta a Timoteo](cartas-paulinas/1ra-carta-a-timoteo/README.md)
   * [La 1ra Carta a Timoteo: Introducción General](cartas-paulinas/1ra-carta-a-timoteo/la-1ra-carta-a-timoteo-introduccion-general.md)
   * [1:1-2 Saludos de Pablo](cartas-paulinas/1ra-carta-a-timoteo/1-1-2-saludos-de-pablo.md)
@@ -84,3 +92,7 @@
 * [Reference](reference/reference.md)
 * [Configuration](reference/configuration.md)
 * [Glossary](reference/glossary.md)
+
+***
+
+* [Trivia · Tito](trivia-tito.md)
