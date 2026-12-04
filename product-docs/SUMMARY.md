@@ -96,3 +96,4 @@
 ***
 
 * [Trivia · Tito](trivia-tito.md)
+* [Trivia · Tito](trivia-tito-1.md)
