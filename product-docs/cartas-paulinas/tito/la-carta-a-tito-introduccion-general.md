@@ -91,3 +91,5 @@ La iglesia cretense era **muy joven y desorganizada**. Faltaba estructura de lid
 Tito es breve —apenas tres capítulos— pero concentra el equilibrio perfecto que caracteriza al cristianismo maduro: **doctrina y vida, gracia y obras, creencia y conducta**. Pablo no deja que la fe se vuelva pura teoría ("los de la circuncisión" tenían doctrina pero vidas corruptas), ni permite que la conducta se vuelva legalismo (las buenas obras brotan de la gracia, no la compran). En una isla famosa por la hipocresía y la palabra vacía, el mensaje era demoledoramente claro: una fe verdadera se _nota_. Por eso Tito sigue siendo una de las cartas más útiles para pensar la relación entre lo que creemos y cómo vivimos.
 
 </details>
+
+{% embed url="https://www.youtube.com/watch?v=SuJmsIu_1-M" %}

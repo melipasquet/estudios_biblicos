@@ -113,3 +113,5 @@ Esta carta es especialmente rica en personajes: en el capítulo final Pablo menc
 2da Timoteo tiene un peso emocional que ninguna otra carta iguala, porque son literalmente **las últimas palabras conocidas del apóstol Pablo**. Hay algo profundamente conmovedor en ver al hombre que transformó el cristianismo primitivo, que escribió los tratados teológicos más influyentes de la historia, reducido a una celda fría, abandonado por casi todos, pidiendo un abrigo y la compañía de un amigo. Y sin embargo, ni una sola línea respira derrota. Al contrario: es un testamento de victoria. Por eso la iglesia de todos los tiempos ha vuelto a 4:7-8 como el modelo de una vida bien vivida y una muerte bien enfrentada: la carrera acabada, la fe guardada, la corona esperando.
 
 </details>
+
+{% embed url="https://www.youtube.com/watch?v=lvNqjbjTytE" %}

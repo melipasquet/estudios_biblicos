@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo, prisionero por Cristo, y Timoteo escriben a Filemón, Apia, Arquipo y la
+  iglesia en su casa, y les desean gracia y paz de Dios y del Señor Jesús.
+---
+
 # 1:1-3 Saludos de Pablo
 
 _1 Yo, Pablo, prisionero por predicar la Buena Noticia acerca de Cristo Jesús, junto con nuestro hermano Timoteo, les escribo esta carta a Filemón, nuestro amado colaborador,_
@@ -5,6 +11,10 @@ _1 Yo, Pablo, prisionero por predicar la Buena Noticia acerca de Cristo Jesús, 
 _2 a nuestra hermana Apia, a Arquipo, nuestro compañero en la lucha, y a la iglesia que se reúne en tu casa._
 
 _3 Que Dios nuestro Padre y el Señor Jesucristo les den gracia y paz._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
 
 {% stepper %}
 {% step %}
@@ -40,3 +50,69 @@ Los judíos tenían sus sinagogas, pero los cristianos se congregaban en las cas
 Pablo da su saludo acostumbrado de gracia y paz, encontrado en cada una de sus cartas. Sin embargo, este saludo no está dirigido a toda una congregación, sino a Filemón como individuo. Esto hace que la carta sea única entre los escritos de Pablo.
 {% endstep %}
 {% endstepper %}
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+**1:1-2** ¿Cómo se presenta Pablo y quién lo acompaña en el saludo? ¿A quién le escribe la carta?
+
+**1:2** ¿A quiénes más se dirige Pablo, además de Filemón? ¿Cómo llama a Arquipo y dónde se reúne la iglesia?
+
+**1:3** ¿Qué les desea Pablo a Filemón, Apia, Arquipo y la iglesia? ¿De parte de quién?
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+**1. Pablo se define como prisionero por predicar la Buena Noticia de Cristo, y no como prisionero de Roma ni de sus circunstancias (v1)**
+
+* Cuando cuento una situación difícil que estoy atravesando, ¿a quién o a qué le atribuyo lo que me pasa?
+
+***
+
+**2. Pablo reconoce a quienes comparten su obra con títulos de afecto y de compañerismo: colaborador amado, hermana, compañero en la lucha (v1-2)**
+
+* ¿Cuándo fue la última vez que le expresé a alguien con quien sirvo o camino en la fe cuánto valoro lo que aporta?
+
+***
+
+**3. Pablo escribe a toda la casa (esposa, colaborador e iglesia) porque el asunto de la carta los involucra a todos (v1-2)**
+
+* En las decisiones que me tocan a mí pero también afectan a otros, ¿a quién incluyo y en qué momento?
+
+***
+
+**4. La iglesia se reunía en una casa, lo que muestra que la vida de fe compartida ocurre en el espacio cotidiano (v2)**
+
+* ¿Qué pasa hoy en mi casa que tenga que ver con compartir la fe con otros?
+
+***
+
+**5. Pablo desea gracia y paz de Dios Padre y del Señor Jesucristo a personas concretas, con nombre propio (v3)**
+
+* Cuando pienso en las personas cercanas a mí, ¿qué le pido a Dios para cada una?
+
+***
+
+###
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+* Esta semana, la próxima vez que cuentes una situación difícil, fijate cómo la nombrás y a quién o a qué le atribuís lo que pasa. Después escribí cómo la contarías si la describieras como Pablo, desde lo que hacés por Cristo.
+* Elegí a una persona con quien servís o caminás en la fe y mandale esta semana un mensaje o decile en persona algo concreto que valorás de ella.
+* Pensá en una decisión próxima que involucre a otras personas de tu casa o de tu iglesia, y conversala con ellas antes de definirla.
+* Anotá qué cosas pasan hoy en tu casa que tengan que ver con la fe compartida (una comida, una oración, una visita, una conversación). Elegí una y planeá cuándo vas a hacerla esta semana.
+* Escribí los nombres de cinco personas cercanas y, al lado de cada una, una petición concreta para su vida. Orá por esa lista durante la semana.
+
+</details>

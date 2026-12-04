@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo ruega a Filemón que reciba a Onésimo, antes esclavo y ahora hermano
+  amado, como a él mismo; y si algo debe, que se lo cobre a Pablo.
+---
+
 # 1:8-22 Súplica de Pablo por Onésimo
 
 _8 Por esta razón me atrevo a pedirte un favor. Podría exigírtelo en el nombre de Cristo, porque es correcto que lo hagas;_
@@ -29,6 +35,10 @@ _20 Sí, mi hermano, te ruego que me hagas este favor por amor al Señor. Dame e
 _21 Mientras escribo esta carta estoy seguro de que harás lo que te pido, ¡y aún más!_
 
 _22 Otra cosa: por favor, prepárame un cuarto de huéspedes, porque espero que Dios responda a las oraciones de ustedes y que me permita volver a visitarlos pronto._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
 
 {% stepper %}
 {% step %}
@@ -91,3 +101,98 @@ Pablo dejó la prisión poco tiempo después de que esta carta fuera escrita, pe
 _<mark style="background-color:yellow;">**porque espero que Dios responda a las oraciones de ustedes y que me permita volver a visitarlos pronto:**</mark>_ Pablo quería que Filemón orara, y no pensaba que las oraciones eran una mera formalidad. Pablo creía que por las oraciones de Filemón podrían estar juntos una vez más.<br>
 {% endstep %}
 {% endstepper %}
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+**1:8-9** ¿Qué podría exigirle Pablo a Filemón en nombre de Cristo y qué prefiere hacer en cambio, por amor? ¿Cómo se describe Pablo a sí mismo?
+
+**1:10** ¿Qué le suplica Pablo a Filemón en favor de Onésimo? ¿Cómo se convirtió Pablo en su padre en la fe y dónde estaba en ese momento?
+
+**1:11-12** ¿Cómo describe Pablo a Onésimo en el pasado y cómo lo describe ahora? ¿Qué hace Pablo con él y qué va con Onésimo?
+
+**1:13-14** ¿Qué quería hacer Pablo con Onésimo y por qué no lo hizo? ¿Qué prefirió que hiciera Filemón?
+
+**1:15-16** ¿Qué parece haber ocurrido con Onésimo por un corto tiempo y para qué? ¿Qué es Onésimo ahora para Filemón?
+
+**1:17-18** ¿Cómo quiere Pablo que Filemón reciba a Onésimo? ¿Qué le pide que haga si Onésimo lo perjudicó o le debe algo?
+
+**1:19** ¿Qué escribe Pablo con su propia mano? ¿Qué dice que no mencionará?
+
+**1:20-21** ¿Qué le ruega Pablo a Filemón y por amor a quién? ¿De qué está seguro Pablo mientras escribe?
+
+**1:22** ¿Qué le pide Pablo a Filemón que le prepare y por qué?
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+**1. Pablo podría exigir en nombre de su autoridad, pero prefiere pedir por amor y confiar en que Filemón hará aún más, para que su obediencia sea sincera y no forzada (v8-9, 14, 20-21)**
+
+* La última vez que supe que algo era correcto y estaba en mi mano exigirlo, ¿cómo lo planteé?
+
+***
+
+**2. Pablo se involucra personalmente en la vida de quien recién cree: lo llama hijo y le entrega su propio corazón (v10, 12)**
+
+* ¿En qué creyentes jóvenes en la fe estoy invirtiendo algo mío (tiempo, enseñanza, oración, recursos)?
+
+***
+
+**3. Dios puede transformar a alguien de quien se esperaba poco: Onésimo, que significa "útil", pasó de no serlo a serlo para los dos (v11)**
+
+* ¿A quién veo hoy principalmente por lo que fue o hizo antes?
+
+***
+
+**4. Reconciliar no significa esquivar lo que se hizo mal: Pablo envía a Onésimo de vuelta para que enfrente lo que correspondía (v12, 14)**
+
+* La última vez que perjudiqué a alguien, ¿qué hice para enfrentarlo y repararlo?
+
+***
+
+**5. En Cristo, la relación cambia de raíz: Onésimo deja de ser una posesión para ser un hermano amado, más allá de la posición social (v16)**
+
+* ¿Con qué creyentes de mi iglesia paso más tiempo, y con quiénes casi no comparto?
+
+***
+
+**6. Perdonar es recibir al otro como quisiéramos ser recibidos: Pablo pide que Filemón reciba a Onésimo como lo recibiría a él (v17)**
+
+* Cuando alguien que me falló se acerca de nuevo, ¿cómo lo recibo?
+
+***
+
+**7. Pablo se pone en el lugar de Onésimo y se hace cargo de su deuda, como Cristo lo hizo por nosotros (v18-19)**
+
+* Cuando alguien me debe algo (dinero, tiempo, una disculpa), ¿qué hago con esa deuda?
+
+***
+
+**8. Pablo cuenta con la hospitalidad y con la oración de sus hermanos para sus planes, y no las trata como una formalidad (v22)**
+
+* ¿En qué planes o decisiones de mi vida cuento con la oración de otros creyentes?
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+* Pensá en algo que tengas que pedirle a alguien esta semana. Antes de hacerlo, escribí cómo se lo pedirías desde el amor y no desde tu razón o tu posición, y hacelo así.
+* Elegí a un creyente nuevo o joven en la fe y ofrecele esta semana algo concreto: leer un pasaje juntos, orar con él o compartir una comida.
+* Escribí el nombre de alguien a quien ves sobre todo por lo que hizo antes. Orá por esa persona pidiendo ver lo que Dios está haciendo hoy en su vida, y buscá esta semana una ocasión para conversar con ella con esa mirada.
+* Recordá la última vez que perjudicaste a alguien y revisá si quedó algo sin reparar. Si es así, hablale o escribile esta semana para reconocerlo y repararlo. Si ya lo resolviste, agradecele a Dios por eso en oración.
+* Anotá con qué creyentes de tu iglesia compartiste tiempo en el último mes y con quiénes no. Elegí a una persona del segundo grupo e invitala a algo concreto esta semana.
+* Pensá en la última vez que alguien que te falló se acercó, y escribí cómo lo recibiste. Elegí una palabra o un gesto concreto para recibir a esa persona como recibirías a alguien que querés.
+* Anotá las deudas que otros tienen con vos (dinero, tiempo, disculpas) y al lado qué hacés con cada una. Elegí una y llevala a oración, recordando lo que Cristo cargó por vos.
+* Elegí un plan o una decisión que tenés por delante y pedile a dos creyentes que oren por eso esta semana, contándoles concretamente de qué se trata.
+
+</details>

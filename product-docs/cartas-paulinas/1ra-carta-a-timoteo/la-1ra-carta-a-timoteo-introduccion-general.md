@@ -97,3 +97,5 @@ La carta es entonces, a la vez, un **manual de organización eclesial** y una **
 1ra Timoteo es, junto con 2 Timoteo y Tito, el texto fundacional sobre **cómo se organiza y se cuida una iglesia local**. Mientras cartas como Romanos o Efesios elevan la mirada a las grandes verdades del evangelio, las pastorales bajan al terreno de lo concreto: quién debe liderar, cómo tratar a cada grupo, cómo enfrentar el error, cómo manejar el dinero. Es la voz de un Pablo anciano que, sabiéndose cerca del final, se preocupa por dejar la iglesia en buenas manos y bien ordenada. Para cualquiera interesado en el liderazgo y la vida de la comunidad cristiana, es lectura indispensable.
 
 </details>
+
+{% embed url="https://www.youtube.com/watch?v=K5xCbQcSsOE" %}
