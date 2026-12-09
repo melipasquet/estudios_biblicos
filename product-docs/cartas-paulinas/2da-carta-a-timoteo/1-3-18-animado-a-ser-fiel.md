@@ -283,3 +283,125 @@ Onesíforo vivió a la altura del significado de su nombre, que significa “por
 **1:15-18** ¿Qué contraste presenta Pablo entre quienes lo abandonaron y Onesíforo? ¿Qué hizo este último por él?
 
 </details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+**1. Pablo sirve a Dios con la conciencia limpia, igual que sus antepasados (v3)**
+
+* ¿Qué significa para mí servir a Dios con la conciencia limpia?
+* ¿Qué hago cuando mi conciencia me señala algo mientras estoy sirviendo?
+
+***
+
+**2. Pablo ora constantemente por Timoteo y desea volver a verlo, y así sostiene el vínculo a la distancia (v3-4)**
+
+* ¿Por quiénes oro de manera regular, aun cuando estamos lejos?
+* ¿Qué hago para mantener cercanos a mis hermanos en la fe cuando no podemos vernos?
+
+***
+
+**3. La fe sincera de Timoteo viene de su abuela Loida y de su madre Eunice (v5)**
+
+* ¿Quiénes me transmitieron la fe que tengo hoy?
+* ¿Qué ven de mi fe las personas con quienes convivo?
+
+***
+
+**4. Pablo le pide a Timoteo que avive el fuego del don que recibió, y Dios espera la cooperación de quien lo recibe (v6)**
+
+* ¿Qué dones o capacidades entiendo que Dios me dio?
+* ¿Qué decisiones concretas tomé últimamente para ponerlos en práctica?
+
+***
+
+**5. Dios no da un espíritu de temor y timidez sino de poder, amor y autodisciplina (v7)**
+
+* ¿Qué miedos influyen hoy en mis decisiones?
+* ¿Cómo se vería actuar con poder, amor y autodisciplina frente a esos miedos?
+
+***
+
+**6. Pablo alienta a Timoteo con verdades de Dios porque sabe que atraviesa una situación difícil y necesita ese aliento (v6-8)**
+
+* ¿Cuándo fue la última vez que alenté a alguien, y con qué fundamento lo hice?
+* Cuando atravieso una situación difícil, ¿en qué cosas encuentro aliento para seguir adelante?
+
+***
+
+**7. Pablo le pide a Timoteo que no se avergüence de hablar de Cristo, aunque seguir a un Maestro crucificado pareciera extraño (v8)**
+
+* ¿En qué ámbitos de mi vida (trabajo, familia, amistades) se nota que sigo a Cristo, y en cuáles se nota menos?
+* ¿Qué me pasa por dentro cuando tengo la oportunidad de hablar de Cristo con alguien?
+
+***
+
+**8. Pablo invita a Timoteo a sufrir junto con él por la Buena Noticia, con las fuerzas que Dios da (v8)**
+
+* ¿Cómo me hago presente hoy en la vida de creyentes que están sufriendo por su fe, cerca o lejos?
+
+***
+
+**9. Dios nos salvó y nos llamó a una vida santa, no por lo que merecíamos sino por su plan y su gracia desde antes del comienzo del tiempo (v9)**
+
+* ¿Qué entiendo de por qué Dios me salvó y me llamó?
+* ¿Qué relación veo entre lo que Dios hizo por mí y la vida santa a la que me llamó?
+
+***
+
+**10. Cristo destruyó el poder de la muerte e iluminó el camino a la vida mediante la Buena Noticia (v10)**
+
+* ¿Qué siento cuando pienso en mi propia muerte o en la de alguien que quiero?
+* ¿Cómo hablo de la muerte y de la vida eterna con las personas que me rodean?
+
+***
+
+**11. Pablo no se avergüenza de su prisión porque sabe en quién confía, y conocer a Dios da verdadera valentía (v11-12)**
+
+* Cuando mis circunstancias se ponen difíciles, ¿qué sé de Dios que me sostiene?
+* ¿Qué estoy dejando hoy en las manos de Dios, confiando en que él lo guarda?
+
+***
+
+**12. Pablo le pide a Timoteo que se aferre a la sana enseñanza que aprendió de él, una enseñanza formada por la fe y el amor (v13)**
+
+* ¿De quiénes aprendí lo que hoy creo?
+* ¿Cómo se ven la fe y el amor en la manera en que uso lo que sé de la Palabra?
+
+***
+
+**13. Timoteo debe guardar la verdad que se le confió por el poder del Espíritu Santo y no por sus propias fuerzas (v14)**
+
+* Cuando me cuesta mantenerme fiel a lo que sé que es verdad, ¿a qué recurro primero?
+* ¿Qué lugar le doy al Espíritu Santo, que vive en mí, en mi esfuerzo por ser fiel?
+
+***
+
+**14. Pablo, casi solo, contrasta a quienes lo abandonaron con Onesíforo, que lo visitó muchas veces, no se avergonzó de sus cadenas y lo buscó hasta encontrarlo (v15-18)**
+
+* Cuando alguien que sirve a Dios atraviesa un momento incómodo o poco popular, ¿qué hago?
+* ¿Qué estoy dispuesta a hacer por acompañar a alguien cuando hacerlo me implica esfuerzo o incomodidad?
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+* Escribí con tus palabras qué significa para vos servir a Dios con la conciencia limpia. Después pedile a Dios en oración que te muestre si hay algo que tu conciencia te está señalando mientras servís, anotalo y da un paso concreto a partir de eso.
+* Armá una lista de tres personas, con prioridad en quienes sirven con vos, y orá por ellas  esta semana. Escribile a una para contarle que oraste por ella.
+* Anotá quiénes te transmitieron tu fe y agradecele a Dios por ellos. Después elegí a alguien de tu casa o de tu familia y buscá una forma natural de que vea tu fe esta semana, por ejemplo contándole algo que Dios hizo, orando juntos o con un gesto de servicio.
+* Anotá los dones o capacidades que entendés que Dios te dio. Si no los tenés claros, preguntale a dos personas de tu iglesia qué ven en vos y orá pidiendo claridad. Elegí uno y ponelo en práctica esta semana.
+* Anotá un miedo que hoy influye en una decisión tuya. Escribí qué harías frente a ese miedo con poder, amor y autodisciplina, y llevalo a oración.
+* Pensá en alguien que esté atravesando un momento difícil y escribile esta semana un aliento basado en una verdad concreta de la Palabra: un versículo y por qué te sostiene. Si hoy sos vos quien lo atraviesa, anotá qué verdades te sostienen, buscá a una persona de confianza que pueda acompañarte, contale qué necesitás y pedile que ore con vos.
+* Elegí el ámbito donde tu fe se nota menos (trabajo, familia, amistades) y buscá esta semana una forma sencilla y natural de que se note: una conversación, un gesto o una oración antes de comer. Después anotá qué sentiste al hacerlo y llevalo a oración.
+* Pensá en un creyente, cercano o lejano, que esté sufriendo por su fe o pasando por algo difícil. Orá por él esta semana y hacé algo concreto para acompañarlo: un mensaje, una ayuda o una visita.
+* Escribí las razones por las que entendés que Dios te salvó y compará esa lista con 2 Timoteo 1:9. Agradecele en oración por lo que hizo él.
+* Escribí qué sentís al pensar en tu propia muerte o en la de alguien querido y leelo en oración junto con 2 Timoteo 1:10. Después pensá con quién podrías hablar esta semana de lo que Cristo hizo con la muerte y buscá una forma natural de hacerlo.
+* Anotá tres cosas que sabés de Dios y que te sostienen en los momentos difíciles. Elegí algo que estés llevando hoy y entregáselo en oración, diciéndole explícitamente que lo dejás en sus manos.
+* Anotá quiénes te enseñaron lo que creés y agradecele a uno de ellos. Elegí algo que aprendiste de la Palabra y fijate esta semana cómo lo aplicás con fe y amor, no solo como conocimiento.
+* La próxima vez que te cueste mantenerte fiel a algo que sabés que es verdad, anotá a qué recurriste primero. Después pedile fuerzas al Espíritu Santo antes de actuar y anotá qué pasó.
+* Pensá en alguien que esté pasando un momento difícil por su fe o su servicio y visitalo, llamalo o escribile esta semana, aunque cueste. Orá también por alguien que te animó a vos.
+
+</details>

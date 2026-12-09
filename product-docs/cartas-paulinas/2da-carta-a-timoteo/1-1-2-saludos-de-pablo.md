@@ -70,7 +70,30 @@ Timoteo fue su compañero en el segundo y tercer viaje misionero, y Pablo lo dej
 
 <summary>Preguntas de reflexión</summary>
 
+**1. Pablo es apóstol por la voluntad de Dios y no por ambición propia; cada creyente tiene también un papel que Dios quiere que viva (v1)**
 
+* ¿Qué papel entiendo que Dios me dio en este momento de mi vida?
+* ¿De qué manera estoy llevando adelante ese papel en mi día a día?
+
+***
+
+**2. Pablo escribe preso, en un momento muy difícil, y aun ahí su mente está puesta en la promesa de la vida mediante la fe en Cristo (v1)**
+
+* Cuando paso por momentos difíciles, ¿en qué tengo puesta la mente?
+* ¿Cómo podría la promesa de la vida en Cristo alentarme a mí, o a otros que están atravesando una situación difícil?
+
+***
+
+**3. Pablo fue enviado a contar a otros acerca de la vida que Dios prometió, y siguió con esa tarea aun en la adversidad (v1)**
+
+* ¿Cuándo fue la última vez que hablé con alguien de la vida que Cristo prometió?
+* Cuando atravieso una situación difícil, ¿qué me pasa con compartir con otros esa vida que Cristo prometió?
+
+***
+
+**4. Aun en la cárcel, Pablo acompaña a Timoteo como a un hijo y le desea gracia, misericordia y paz (v2)**
+
+* En medio de mis propias dificultades, ¿cuánto espacio me queda para acompañar a otros en su fe?
 
 </details>
 
@@ -78,6 +101,9 @@ Timoteo fue su compañero en el segundo y tercer viaje misionero, y Pablo lo dej
 
 <summary>Llamado a la acción</summary>
 
-
+* Escribí en una frase el papel que entendés que Dios te dio hoy (en tu casa, tu trabajo, tu iglesia) y compará esa frase con cómo usaste tu tiempo esta semana. Si no tenés claro cuál es, dedicá esta semana a orar pidiéndole a Dios que te lo muestre, leé la Escritura con esa pregunta en mente y conversalo con alguien de tu iglesia que te conozca bien.
+* Pensá en el último momento difícil que atravesaste y anotá en qué tenías puesta la mente. Después escribí con tus palabras qué significa para vos "la vida que él ha prometido mediante la fe en Cristo Jesús", y compartila esta semana con alguien que esté pasando por algo difícil.
+* Elegí a una persona con quien podrías hablar esta semana de lo que Dios prometió en Cristo y pensá cómo empezar la conversación de manera natural, por ejemplo con un mensaje o una pregunta. Si estás atravesando algo difícil y eso te frena, llevá esa dificultad a oración y pedile a Dios una oportunidad, aunque sea pequeña.
+* Elegí a un creyente más joven en la fe y escribile o llamalo esta semana. Orá por él pidiendo gracia, misericordia y paz, y decile que lo hiciste.
 
 </details>
