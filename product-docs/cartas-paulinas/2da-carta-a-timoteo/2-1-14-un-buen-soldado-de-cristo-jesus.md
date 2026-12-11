@@ -255,3 +255,122 @@ La Biblia dice que _la fe es por el oír, y el oír, por la palabra de Dios._ (R
 **2:14** ¿Qué les debe recordar Timoteo a los creyentes y qué consecuencias pueden tener las discusiones sobre palabras?
 
 </details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+**1. Pablo le pide a Timoteo que sea fuerte, y esa fuerza viene de la gracia que Dios da en Cristo Jesús y no de sus propias fuerzas (v1)**
+
+* ¿De dónde saco las fuerzas para seguir adelante con lo que Dios me encomendó?
+* ¿Cómo se ve en mi vida cuando sigo adelante con la fuerza que da la gracia de Dios, y cómo se ve cuando lo hago con mis propias fuerzas?
+* ¿Qué hago concretamente para buscar la fuerza de Dios cuando la necesito?
+
+***
+
+**2. Pablo le pide a Timoteo que transmita lo que aprendió a personas fieles que a su vez enseñen a otros (v2)**
+
+* ¿Qué hago con lo que aprendo de la Palabra después de recibirlo?
+* ¿A quiénes les estoy compartiendo lo que aprendí?
+* ¿Qué estoy aprendiendo hoy que después pueda transmitir a otros?
+
+***
+
+**3. Pablo le ordena a Timoteo que soporte el sufrimiento junto con él como un buen soldado de Cristo (v3)**
+
+* Cuando servir a Cristo me resulta difícil o me cuesta algo, ¿qué hago?
+* ¿Qué situación recuerdo en la que me tocó soportar una dificultad junto con otra persona, o acompañarla en su sufrimiento, y cómo fue para mí?
+
+***
+
+**4. Un soldado no se enreda en los asuntos de la vida civil porque quiere agradar a quien lo reclutó (v4)**
+
+* ¿Qué quiere decir que un soldado no se enrede en la vida civil, entendido junto con lo que el resto de la Biblia dice sobre el cuidado de la familia y de las responsabilidades?
+* ¿En qué se me van el tiempo y la energía en una semana normal?
+* ¿Qué estoy dispuesta a dejar de lado, aunque sea bueno, para agradar a quien me llamó?
+
+***
+
+**5. Un atleta solo recibe el premio si compite según las reglas, y el servicio a Dios también se vive a la manera de Dios y no a la propia (v5)**
+
+* Cuando tengo que decidir cómo vivir o servir a Dios, ¿en qué me baso primero?
+
+***
+
+**6. El agricultor representa el trabajo constante y esforzado, y la paciencia para esperar el fruto de su labor (v6)**
+
+* ¿Qué hago de manera constante, semana tras semana, en lo que Dios me encomendó?
+* ¿Qué me pasa cuando el fruto de lo que hago tarda en llegar?
+* ¿Cómo ejercito la paciencia mientras espero ver fruto, y qué es lo que más me cuesta de eso?
+
+***
+
+**7. Pablo le pide a Timoteo que piense en lo que le dice y le asegura que el Señor le dará entendimiento (v7)**
+
+* ¿Qué hago después de leer la Biblia o de escuchar una enseñanza para entenderla y aplicarla?
+* ¿Qué situación recuerdo en la que algo me costó entender, y qué hice en ese momento?
+* Si alguna vez el Señor me permitió entender después algo que antes no podía, ¿qué aprendí de esa experiencia?
+
+***
+
+**8. Pablo le pide a Timoteo que recuerde siempre que Jesucristo, descendiente de David, fue levantado de los muertos, porque es el centro de la Buena Noticia (v8)**
+
+* ¿Qué lugar ocupa la resurrección de Cristo en mi vida diaria?
+* ¿Qué puedo hacer para recordar siempre esa verdad?
+
+***
+
+**9. Pablo está encadenado como un criminal, pero la palabra de Dios no puede ser encadenada, y su poder no depende de él (v9)**
+
+* Cuando alguien no quiere escuchar la Palabra o algo me limita para compartirla, ¿en qué confío para seguir adelante?
+
+***
+
+**10. Pablo está dispuesto a soportar cualquier cosa para que los elegidos de Dios alcancen la salvación y la gloria eterna (v10)**
+
+* ¿Qué estoy dispuesta a soportar para que otros lleguen a conocer a Cristo?
+* ¿Qué ejemplo recuerdo en el que tuve que soportar algo por el bien espiritual de otra persona, y cómo veo esa experiencia hoy?
+
+***
+
+**11. Quien muere con Cristo vivirá con él, y quien soporta privaciones reinará con él (v11-12)**
+
+* Cuando atravieso privaciones o sacrificios por seguir a Cristo, ¿qué pienso sobre lo que viene?
+
+***
+
+**12. Quien niega a Cristo será negado por él, pero cuando somos infieles él permanece fiel porque no puede negar quién es (v12-13)**
+
+* ¿Qué ejemplo podría dar de lo que es negar a Cristo o serle infiel en la vida cotidiana?
+* ¿Qué ejemplo de mi propia vida puedo pensar, y qué puedo hacer al respecto?
+* ¿Qué me dice de Dios el hecho de que permanezca fiel aun cuando yo no lo soy?
+
+***
+
+**13. Pablo le pide a Timoteo que recuerde lo esencial a todos y que ordene dejar las peleas por palabras, porque esos debates inútiles pueden destruir a quienes los oyen (v14)**
+
+* ¿De qué manera les recuerdo lo esencial del evangelio a los demás?
+* Cuando participo en una discusión sobre la fe, ¿cómo me aseguro de mantener lo esencial en el centro?
+* En el último tiempo, ¿qué discusión recuerdo que haya sido inútil, tanto para mí como para quienes la escucharon, y cómo me di cuenta?
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+* Elegí una tarea que hoy sentís pesada y, antes de empezarla, pedile a Dios en oración fuerzas por su gracia y no por las tuyas. Al final de la semana anotá cómo fue y qué diferencia notaste entre hacerla con esa dependencia y hacerla con tus propias fuerzas.
+* Anotá qué estás aprendiendo hoy de la Palabra y elegí a una persona fiel y dispuesta a aprender con quien compartir algo concreto esta semana. Animala a compartirlo a su vez con otra persona.
+* Elegí una situación en la que servir a Cristo te cueste algo hoy y anotá qué hacés cuando se pone difícil. Recordá además una vez en que acompañaste a alguien en un sufrimiento o lo atravesaste junto con otros, y escribí qué te sostuvo entonces.
+* Buscá en la Biblia qué dice sobre el cuidado de la familia y de las responsabilidades (por ejemplo 1 Timoteo 5:8) y escribí qué significa para vos que un soldado no se enrede en la vida civil. Después anotá en qué se te va el tiempo y la energía en una semana normal y elegí una cosa, aunque sea buena, que podés dejar de lado esta semana para tener más disponibilidad para Cristo.
+* Pensá en una decisión reciente sobre cómo vivir o servir a Dios y anotá en qué te basaste primero. Después compará con lo que dice la Palabra al respecto y pedile a Dios en oración discernimiento para decidir a su manera.
+* Elegí una tarea de tu servicio a Dios y comprometete a hacerla de manera constante esta semana, aunque sea pequeña. Anotá qué te pasa cuando el fruto tarda en llegar y pedile paciencia en oración.
+* Antes de leer la Biblia esta semana, pedile a Dios entendimiento. Después de leer, escribí un párrafo con lo que entendiste y una forma concreta de aplicarlo. Recordá también algo que te costó entender y que después Dios te permitió comprender, y agradecele por eso.
+* Elegí una forma concreta de recordar la resurrección de Cristo cada día de esta semana, por ejemplo una nota en un lugar visible o un versículo al empezar el día, y anotá qué efecto tuvo.
+* Elegí a una persona que hoy no quiere escuchar la Palabra, o una situación que te limita para compartirla. Anotá cuál es tu parte en esto y cuál es la parte que le toca a la Palabra de Dios, y entregá lo segundo a Dios en oración.
+* Escribí el nombre de una persona por quien estarías dispuesta a esforzarte para que conozca a Cristo. Elegí un gesto concreto de sacrificio por ella esta semana (tiempo, comodidad o dinero) y orá por ella cada día.
+* Anotá las promesas de los versículos 11 y 12 (vivir con él, reinar con él) y leelas la próxima vez que enfrentes una privación o un sacrificio por seguir a Cristo. Compartí una de ellas con alguien que esté atravesando algo difícil.
+* Escribí un ejemplo de lo que sería negar a Cristo o serle infiel en la vida cotidiana y pensá si alguna situación de tu vida se parece. Si es así, da un paso concreto esta semana para corregirla y agradecele a Dios en oración por permanecer fiel.
+* Elegí una verdad esencial del evangelio, por ejemplo la resurrección de Cristo, y recordásela esta semana a alguien. Anotá también las discusiones sobre la fe en las que participás y, si alguna resultó inútil, elegí dejarla de lado y reemplazala por una conversación sobre lo esencial.
+
+</details>

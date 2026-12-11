@@ -197,3 +197,104 @@ _<mark style="background-color:yellow;">**sigue ... el amor y la paz:**</mark>_ 
 **2:23-26** ¿Cómo debe comportarse un siervo del Señor frente a las discusiones y frente a quienes se oponen a la verdad? ¿Qué espera Pablo que pueda suceder con ellos?
 
 </details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+**1. Pablo le pide a Timoteo que se esfuerce por presentarse delante de Dios y recibir su aprobación, y no la de la gente (v15)**
+
+* ¿Cómo noto, en lo que hago por Dios, de quién estoy buscando la aprobación?
+* ¿Qué lugar ocupa en mi manera de servir saber que Dios examinará mi trabajo?
+
+***
+
+**2. Un buen obrero explica correctamente la palabra de verdad, y eso exige estudiarla con constancia y no interpretarla a conveniencia (v15)**
+
+* ¿Cómo estudio la Palabra de Dios para entender lo que dice y lo que no dice?
+* Cuando un pasaje me incomoda o no me convence, ¿qué hago con él?
+
+***
+
+**3. Las conversaciones inútiles y necias llevan a una conducta cada vez más mundana y se extienden como el cáncer (v16-17, 23)**
+
+* ¿Qué conversaciones de mi día a día terminan en discusión o pleito, y de qué trataban?
+* ¿Cómo reconozco si una conversación o un tema de desacuerdo es inútil?
+
+***
+
+**4. Himeneo y Fileto empezaron bien y se desviaron de la verdad al enseñar que la resurrección ya había ocurrido, y esa idea desvió de la fe a otras personas (v17-18)**
+
+* ¿Cómo comparo lo que creo con lo que dice la Biblia en su conjunto?
+* ¿Qué hago cuando escucho una enseñanza que suena bien pero no sé si coincide con toda la Escritura?
+
+***
+
+**5. La verdad de Dios se mantiene firme porque el Señor conoce a los que son suyos y quienes le pertenecen se apartan de la maldad (v19)**
+
+* ¿En qué veo señales de que pertenezco al Señor?
+* Cuando dudo de que alguien pertenezca al Señor, ¿en qué me baso para pensarlo?
+
+***
+
+**6. Dios quiere usar para toda buena obra a quienes se mantienen limpios, y esa limpieza es obra de Dios en nosotros y también involucra nuestra voluntad y esfuerzo (v20-21)**
+
+* Cuando se trata de mantenerme limpia, ¿qué es lo que hace Dios y qué es lo que me toca hacer a mí?
+* ¿Qué cosas conozco que afectan negativamente mi limpieza y que debería evitar?
+* ¿En qué ámbitos de mi vida (trabajo, hogar, comunidad, y no solo la iglesia) estoy disponible para que Dios me use?
+
+***
+
+**7. Pablo le pide a Timoteo que huya de lo que estimula las pasiones juveniles, porque a veces alejarse es el acto de valentía más grande (v22)**
+
+* ¿Qué situaciones, personas o contenidos despiertan en mí deseos que me apartan de Dios?
+* Cuando noto que una situación me tienta, ¿qué hago en ese momento?
+
+***
+
+**8. La limpieza no es solo evitar lo malo, también es seguir la vida recta, la fidelidad, el amor y la paz (v22)**
+
+* ¿Qué estoy persiguiendo activamente en mi vida cristiana, además de evitar lo malo?
+* ¿Qué hago por estar en paz con los demás, en lo que depende de mí?
+
+***
+
+**9. Pablo le pide a Timoteo que disfrute del compañerismo de quienes invocan al Señor con un corazón puro (v22)**
+
+* ¿Con quiénes comparto hoy el compañerismo de quienes invocan al Señor con un corazón puro?
+
+***
+
+**10. Un siervo del Señor no anda peleando sino que es bondadoso con todos, capaz de enseñar y paciente con las personas difíciles (v23-24)**
+
+* Cuando explico algo a alguien que piensa distinto, ¿cómo suelo comportarme?
+* ¿Con quién me cuesta tener paciencia hoy y qué hago en esos momentos?
+* ¿Qué puedo hacer para tratar con más bondad y paciencia a esa persona?
+
+***
+
+**11. Pablo pide instruir con ternura a los que se oponen a la verdad, porque solo Dios puede cambiar el corazón y liberarlos del engaño (v25-26)**
+
+* Cuando corrijo o enseño a alguien que se opone a lo que creo, ¿cómo lo hago?
+* ¿Qué parte de cambiar el corazón de otra persona me toca a mí y cuál le toca a Dios?
+* ¿Cómo se nota, en mi manera de tratar a quienes se oponen a la verdad, si estoy haciendo mi parte o intentando hacer la que le toca a Dios?
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+* Anotá una situación reciente en la que hiciste algo por Dios y observá de quién esperabas la aprobación. Antes de tu próxima tarea de servicio, pedile a Dios en oración que sea él quien la apruebe y anotá cómo cambia tu manera de hacerla.
+* Elegí un pasaje que hayas leído últimamente, leelo completo con su contexto y escribí qué dice y qué no dice. Si hay un pasaje que te incomoda, anotá qué hacés con él y llevalo a oración.
+* Anotá las conversaciones de esta semana que terminaron en discusión o pleito y de qué trataban. Elegí un tema que decidas dejar de lado y reemplazalo por una conversación que edifique.
+* Elegí una enseñanza que escuchaste últimamente y compará lo que dice con lo que enseña la Biblia en su conjunto. Si no estás segura, consultalo con alguien de tu iglesia que enseñe la Palabra.
+* Escribí señales en tu vida de que pertenecés al Señor, como el deseo de apartarte del mal, y agradecele por ellas. Si no te vienen a la mente, hablalo con alguien de confianza. Después recordá una vez en que dudaste de la fe de otra persona, anotá en qué te basaste y leelo junto con 2 Timoteo 2:19.
+* Anotá qué hace Dios y qué te toca hacer a vos para mantenerte limpia. Escribí también las cosas que conocés que afectan negativamente tu limpieza y que deberías evitar, y elegí una para dejar de lado esta semana. Después elegí un ámbito de tu vida fuera de la iglesia (trabajo, hogar, comunidad), pedile a Dios estar disponible para él ahí y buscá una buena obra concreta para hacer esta semana.
+* Anotá situaciones, personas o contenidos que despiertan en vos deseos que te apartan de Dios. Elegí una y decidí un paso concreto para alejarte de ella esta semana. Si hace falta, pedí ayuda a alguien de confianza.
+* Anotá qué estás persiguiendo hoy en tu vida cristiana (justicia, fidelidad, amor, paz) y elegí una para practicar esta semana en una situación concreta. Pensá en una relación que necesite paz y da un paso para cuidarla, hasta donde dependa de vos.
+* Nombrá a las personas con quienes compartís el compañerismo de quienes invocan al Señor con corazón puro. Si no tenés a nadie, orá pidiendo esa compañía y animate a acercarte esta semana a alguien de tu iglesia.
+* Elegí a una persona con la que te cuesta tener paciencia y anotá qué hacés hoy en esos momentos. Definí una acción concreta para tratarla con más bondad y paciencia esta semana y anotá lo que pasó.
+* Pensá en alguien que hoy se opone a lo que creés y orá por esa persona cada día, pidiéndole a Dios que cambie su corazón. Escribí cuál es tu parte (responder con ternura) y cuál es la de Dios. Después revisá si en tu trato con esa persona estás haciendo tu parte o intentando hacer la de Dios, por ejemplo presionándola para que cambie, y ajustá una conducta concreta esta semana.
+
+</details>

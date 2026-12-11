@@ -124,3 +124,97 @@ Pablo explica que así como Moisés los enfrentó y los derrotó (Éxodo 8:18-19
 **3:8-9** ¿Con quiénes compara Pablo a estos maestros y qué afirma acerca de su mente, su fe y el resultado final de su conducta?
 
 </details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+**1. Los últimos días, que comenzaron con Pentecostés y siguen hasta el regreso de Cristo, serán tiempos difíciles, y por eso hay que aprovechar el tiempo que Dios da (v1)**
+
+* ¿En qué estoy usando el tiempo que Dios me da, sabiendo que vivimos en los últimos días?
+
+***
+
+**2. Pablo describe a personas más que a tiempos, y su lista se parece a la sociedad actual, a la conducta de muchos cristianos y a quienes se ven religiosos, así que nadie está por fuera de ella (v2-5)**
+
+* Al leer la lista de los versículos 2 a 4, ¿cuáles de esas características reconozco en mi propia vida?
+* ¿Qué presiones de la sociedad influyen hoy en mi manera de vivir?
+* ¿De qué manera podría convivir en mí una apariencia religiosa con alguna de estas características?
+
+***
+
+**3. La raíz de la lista es el amor por uno mismo y por el dinero (v2)**
+
+* ¿Qué situaciones recuerdo en las que el amor a mí misma o al dinero influyó en una decisión o actitud que no estaba en línea con el llamado de Dios?
+* ¿Qué puedo hacer para trabajar en esa raíz y que no me lleve a otras cosas?
+
+***
+
+**4. Pablo habla de personas sin amor de familia que no perdonan y calumnian, y eso se nota en cómo tratan a los más cercanos (v3)**
+
+* ¿Cómo se nota mi amor por mi familia en lo cotidiano?
+* ¿A quién me cuesta perdonar hoy y qué hago con eso?
+
+***
+
+**5. Estas personas actúan como religiosas pero rechazan el poder que las haría obedientes a Dios, y la apariencia de piedad sin fe, amor ni adoración no tiene valor (v5)**
+
+* ¿Cómo se ve, en la práctica, hacer cosas como ir a la iglesia, saber doctrina o seguir tradiciones sin fe, amor ni adoración?
+* ¿Cómo puedo identificar esa diferencia en mí misma?
+* ¿Qué cambios concretos produjo en mi conducta diaria lo que hago como cristiana?
+
+***
+
+**6. Pablo le ordena a Timoteo que se aleje de quienes actúan como religiosos, porque su conducta diaria los delata (v5)**
+
+* ¿Qué situación recuerdo en la que me encontré con alguien que actuaba como religioso, y cómo me di cuenta por su conducta?
+* ¿De qué manera abordé esa situación, y qué tanto coincidió con lo que Pablo ordena?
+* ¿Qué razones entiendo que tiene Pablo para pedirle a Timoteo que se aleje de esas personas?
+
+***
+
+**7. Los falsos maestros se aprovechan de personas vulnerables que cargan culpa y buscan nuevas enseñanzas, y la falta de conocimiento de la Palabra las deja expuestas al engaño (v6-7)**
+
+* ¿Qué hago para conocer la Palabra de Dios lo suficiente como para reconocer una enseñanza que no es fiel a ella?
+* ¿Cómo me afectan la culpa o la necesidad de respuestas al elegir qué enseñanzas escuchar?
+* ¿Qué hago para ayudar a quienes recién empiezan en la fe a crecer en la Palabra?
+
+***
+
+**8. Quienes siempre aprenden pero jamás logran entender la verdad muestran que estudiar sin poner en práctica no basta (v7)**
+
+* ¿Qué cosas aprendí en el último tiempo que todavía no puse en práctica?
+* ¿Qué busco cuando estudio la Palabra de Dios?
+
+***
+
+**9. Janes y Jambres se opusieron a Moisés con poder real, y un poder espiritual puede venir de una fuente demoníaca y no de Dios (v8)**
+
+* ¿Qué criterio uso para decidir si una experiencia o un poder espiritual viene de Dios?
+* ¿Qué lugar le doy a la Palabra de Dios para evaluar lo que veo o escucho sobre experiencias espirituales?
+
+***
+
+**10. Los falsos maestros no se saldrán con la suya por mucho tiempo, porque algún día todo se conocerá, como pasó con Janes y Jambres (v9)**
+
+* ¿Qué sentimientos me genera pensar que algún día todo lo que hago se conocerá?
+* Si hay algo que preferiría que no se supiera, ¿qué estoy haciendo con eso?
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+* Anotá en qué usás tu tiempo en una semana normal y elegí una cosa concreta para aprovecharlo mejor en lo que Dios te encomendó. Pedile sabiduría en oración.
+* Leé 2 Timoteo 3:2-4 y marcá las características que reconocés en tu vida. Anotá en qué situaciones aparecen, pensá de qué manera una apariencia religiosa podría convivir en vos con alguna de ellas y llevalo a Dios en oración. Anotá también una presión de la sociedad que influya en tu manera de vivir.
+* Anotá situaciones en las que el amor a vos misma o al dinero influyó en una decisión o actitud que no estaba en línea con el llamado de Dios. Elegí una y definí un paso concreto para trabajar en esa raíz, y llevalo a oración.
+* Pensá en un gesto concreto para demostrarle cariño a alguien de tu familia esta semana. Si hay alguien a quien te cuesta perdonar, llevalo a oración y da un paso, como hablar con esa persona o pedirle ayuda a alguien de confianza.
+* Describí con tus palabras cómo se ve hacer una práctica cristiana sin fe, amor ni adoración, y cómo podrías reconocerlo en vos misma. Elegí una práctica que hacés por costumbre (ir a la iglesia, saber doctrina, seguir tradiciones), pedile a Dios en oración que te ayude a vivirla desde la fe, el amor y la adoración, y anotá un cambio concreto que produjo en tu conducta.
+* Recordá una situación en la que te encontraste con alguien que actuaba como religioso y anotá cómo te diste cuenta y cómo la abordaste. Compará lo que hiciste con lo que Pablo ordena en el versículo 5 y escribí por qué entendés que conviene actuar así.
+* Elegí una enseñanza que estés escuchando hoy y verificá si es fiel a la Palabra, leyendo el pasaje completo. Pensá en alguien que recién empieza en la fe y ofrecele leer juntas un pasaje esta semana.
+* Anotá tres cosas que aprendiste últimamente y que todavía no pusiste en práctica, y elegí una para aplicar esta semana. Antes de estudiar la Palabra, pedile a Dios que te muestre su verdad y su voluntad para tu vida.
+* Pensá en una experiencia o poder espiritual del que hayas oído hablar últimamente y anotá qué criterio usaste para evaluarlo. Compará ese criterio con lo que dice la Escritura.
+* Escribí qué sentís al pensar que algún día todo se conocerá. Si hay algo que preferirías que no se supiera, da un paso concreto esta semana para cambiarlo, hablándolo con Dios y, si hace falta, con alguien de confianza.
+
+</details>
