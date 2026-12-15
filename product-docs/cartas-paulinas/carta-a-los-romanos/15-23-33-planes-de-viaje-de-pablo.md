@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo planea visitar Roma camino a España, pero antes llevará una ofrenda a
+  los pobres de Jerusalén, y pide que oren por él y por su misión.
+---
+
 # 15:23-33 Planes de viaje de Pablo
 
 _23 Ahora que terminé mi trabajo en estas regiones y después de todos estos largos años de espera, tengo muchos deseos de ir a verlos._

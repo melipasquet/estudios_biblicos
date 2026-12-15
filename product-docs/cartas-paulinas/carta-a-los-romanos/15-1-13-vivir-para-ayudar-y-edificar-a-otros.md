@@ -1,3 +1,9 @@
+---
+description: >-
+  Los fuertes deben soportar a los débiles y aceptarse como Cristo los aceptó,
+  judíos y gentiles, para que el Dios de esperanza los llene de gozo.
+---
+
 # 15:1-13 Vivir para ayudar y edificar a otros
 
 _1 Los que somos fuertes debemos tener consideración de los que son sensibles a este tipo de cosas. No debemos agradarnos solamente a nosotros mismos._

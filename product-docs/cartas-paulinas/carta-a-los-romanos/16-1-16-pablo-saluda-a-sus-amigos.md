@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo recomienda a la diaconisa Febe y envía saludos a numerosos colaboradores
+  y creyentes de Roma, pidiendo que se saluden unos a otros con amor.
+---
+
 # 16:1-16 Pablo saluda a sus amigos
 
 _1 Les encomiendo a nuestra hermana Febe, quien es diaconisa de la iglesia en Cencrea._

@@ -1,3 +1,9 @@
+---
+description: >-
+  La ley no es pecado, sino santa y buena, pues me mostró mi pecado; fue el
+  pecado el que usó el mandato bueno para engañarme y darme muerte.
+---
+
 # 7:7-13 La ley de Dios revela nuestro pecado
 
 _7 Ahora bien, ¿acaso sugiero que la ley de Dios es pecaminosa? ¡De ninguna manera! De hecho, fue la ley la que me mostró mi pecado. Yo nunca hubiera sabido que codiciar es malo si la ley no dijera: «No codicies»._

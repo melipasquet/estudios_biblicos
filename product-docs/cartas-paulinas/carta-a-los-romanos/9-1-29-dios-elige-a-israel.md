@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo se duele por Israel, pero no todo descendiente es hijo de Dios, pues él
+  elige por misericordia, como el alfarero, y salva a un remanente.
+---
+
 # 9:1-29 Dios elige a Israel
 
 _1 Con Cristo de testigo hablo con toda veracidad. Mi conciencia y el Espíritu Santo lo confirman._

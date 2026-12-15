@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo explica su ministerio como mensajero de Cristo a los gentiles, con el
+  anhelo de predicar donde aún no se conocía el nombre de Cristo.
+---
+
 # 15:14-22 Propósito de la carta
 
 _14 Mis amados hermanos, estoy plenamente convencido de que ustedes están llenos de bondad. Conocen estas cosas tan bien que pueden enseñárselas unos a otros._

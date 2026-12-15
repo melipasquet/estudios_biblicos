@@ -1,3 +1,9 @@
+---
+description: >-
+  Ya no hay condenación en Cristo, pues el Espíritu nos libra del pecado y nos
+  guía como hijos de Dios, herederos junto con Cristo de su gloria.
+---
+
 # 8:1-17 La vida en el Espíritu
 
 _1 Por lo tanto, ya no hay condenación para los que pertenecen a Cristo Jesús; Testimonios Cristianos_

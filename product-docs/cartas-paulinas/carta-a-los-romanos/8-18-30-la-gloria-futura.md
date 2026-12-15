@@ -1,3 +1,9 @@
+---
+description: >-
+  Los sufrimientos de ahora no se comparan con la gloria futura que la creación
+  anhela, pues el Espíritu nos ayuda y Dios hace que todo coopere para bien.
+---
+
 # 8:18-30 La gloria futura
 
 _18 Sin embargo, lo que ahora sufrimos no es nada comparado con la gloria que él nos revelará más adelante._

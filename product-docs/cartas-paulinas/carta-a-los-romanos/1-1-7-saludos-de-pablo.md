@@ -19,3 +19,35 @@ _5 Por medio de Cristo, Dios nos ha dado a nosotros, como apóstoles, el privile
 _6 Ustedes están incluidos entre los gentiles que fueron llamados a pertenecer a Jesucristo._
 
 _7 Les escribo a todos ustedes, los amados de Dios que están en Roma y son llamados a ser su pueblo santo. Que Dios nuestro Padre y el Señor Jesucristo les den gracia y paz._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

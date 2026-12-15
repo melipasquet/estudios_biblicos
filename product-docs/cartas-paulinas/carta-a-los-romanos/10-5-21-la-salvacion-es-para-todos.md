@@ -1,3 +1,9 @@
+---
+description: >-
+  La salvación es por creer en el corazón y confesar que Jesús es Señor, y
+  alcanza a todo el que lo invoca, pues la fe nace de oír el mensaje de Cristo.
+---
+
 # 10:5-21 La salvación es para todos
 
 _5 Pues Moisés escribe que la ley exige obediencia a todos sus mandatos para que una persona llegue a ser justa ante Dios._

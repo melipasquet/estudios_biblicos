@@ -1,3 +1,9 @@
+---
+description: >-
+  Los gentiles alcanzaron la justicia por la fe, pero Israel tropezó buscándola
+  por la ley, sin ver que Cristo es su fin para todo el que cree.
+---
+
 # 9:30-10:4 Incredulidad de Israel
 
 _30 ¿Qué significa todo esto? Aunque los gentiles no trataban de seguir las normas de Dios, fueron hechos justos a los ojos de Dios; y eso sucedió por medio de la fe._

@@ -1,3 +1,9 @@
+---
+description: >-
+  La única deuda es amarse, pues el amor al prójimo cumple la ley; y como la
+  salvación está cerca, dejen las obras oscuras y vístanse de Cristo.
+---
+
 # 13:8-14 El amor cumple con los requisitos de Dios
 
 _8 No deban nada a nadie, excepto el deber de amarse unos a otros. Si aman a su prójimo, cumplen con las exigencias de la ley de Dios._

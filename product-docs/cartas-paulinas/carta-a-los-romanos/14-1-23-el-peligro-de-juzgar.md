@@ -1,3 +1,9 @@
+---
+description: >-
+  Acepten al débil en la fe y no se juzguen por comidas o días, pues el reino no
+  es comida sino justicia y paz; eviten hacer tropezar al hermano.
+---
+
 # 14:1-23 El peligro de juzgar
 
 _1 Acepten a los creyentes que son débiles en la fe y no discutan acerca de lo que ellos consideran bueno o malo._

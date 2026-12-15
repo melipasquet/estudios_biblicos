@@ -1,3 +1,9 @@
+---
+description: >-
+  Muertos al pecado y vivos con Cristo, ya no servimos al pecado sino a Dios,
+  pues el pecado paga muerte y Dios regala la vida eterna.
+---
+
 # 6:1-23 Cristo quebró el poder del pecado
 
 _1 Ahora bien, ¿deberíamos seguir pecando para que Dios nos muestre más y más su gracia maravillosa?_

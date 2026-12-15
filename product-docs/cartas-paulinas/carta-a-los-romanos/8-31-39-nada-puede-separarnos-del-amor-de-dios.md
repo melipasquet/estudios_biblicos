@@ -1,3 +1,9 @@
+---
+description: >-
+  Si Dios está a favor nuestro, nadie puede condenarnos, y nada en la creación
+  podrá jamás separarnos del amor de Dios revelado en Cristo.
+---
+
 # 8:31-39 Nada puede separarnos del amor de Dios
 
 _31 ¿Qué podemos decir acerca de cosas tan maravillosas como estas? Si Dios está a favor de nosotros, ¿quién podrá ponerse en nuestra contra?_

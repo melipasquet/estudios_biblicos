@@ -1,3 +1,9 @@
+---
+description: >-
+  Sométanse a las autoridades, pues provienen de Dios y están a su servicio;
+  páguenles los impuestos y denles el respeto y la honra debidos.
+---
+
 # 13:1-7 Respeto por las autoridades
 
 _1 Toda persona debe someterse a las autoridades de gobierno, pues toda autoridad proviene de Dios, y los que ocupan puestos de autoridad están allí colocados por Dios._

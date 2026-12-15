@@ -1,3 +1,9 @@
+---
+description: >-
+  Dios no rechazó a Israel, pues queda un remanente fiel por gracia, y los
+  gentiles fueron injertados como ramas en el olivo, sin motivo para jactarse.
+---
+
 # 11:1-24 Misericordia de Dios con Israel
 
 _1 Entonces pregunto: ¿acaso Dios ha rechazado a su propio pueblo, la nación de Israel? ¡Por supuesto que no! Yo mismo soy israelita, descendiente de Abraham y miembro de la tribu de Benjamín. Oraciones a Dios_
@@ -18,10 +24,6 @@ _8 Como dicen las Escrituras: «Dios los hizo caer en un sueño profundo. Hasta 
 
 _9 También David dijo: «Que su mesa de abundancia se convierta en una trampa, en un engaño que los lleve a pensar que todo está bien. Que sus bendiciones los hagan tropezar, y que reciban su merecido._
 
-_Ver más_\
-_Descubrir Libros_\
-_Libros cristianos_\
-_Libros de la Biblia_\
 _10 Que sus ojos queden ciegos para que no puedan ver, y que la espalda se les encorve para siempre»._
 
 _11 ¿Acaso el pueblo de Dios tropezó y cayó sin posibilidad de recuperarse? ¡De ninguna manera! El pueblo fue desobediente, por eso Dios puso la salvación al alcance de los gentiles. Sin embargo, él quería que su propio pueblo sintiera celos y la reclamara para sí._

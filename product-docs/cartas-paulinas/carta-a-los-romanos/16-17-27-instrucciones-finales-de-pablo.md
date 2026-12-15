@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo advierte contra los que causan divisiones, envía saludos de sus
+  compañeros y cierra dando gloria al único Dios sabio por medio de Jesucristo.
+---
+
 # 16:17-27 Instrucciones finales de Pablo
 
 _17 Y ahora, mis amados hermanos, les pido algo más. Tengan cuidado con los que causan divisiones y trastornan la fe de los creyentes al enseñar cosas que van en contra de las que a ustedes se les enseñaron. Manténganse lejos de ellos._

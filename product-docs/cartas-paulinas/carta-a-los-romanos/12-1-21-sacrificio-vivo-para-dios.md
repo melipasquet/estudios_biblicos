@@ -1,3 +1,9 @@
+---
+description: >-
+  Ofrezcan su cuerpo como sacrificio vivo y sean transformados, usando cada uno
+  sus dones y amando de verdad, hasta vencer el mal haciendo el bien.
+---
+
 # 12:1-21 Sacrificio vivo para Dios
 
 _1 Por lo tanto, amados hermanos, les ruego que entreguen su cuerpo a Dios por todo lo que él ha hecho a favor de ustedes. Que sea un sacrificio vivo y santo, la clase de sacrificio que a él le agrada. Esa es la verdadera forma de adorarlo._

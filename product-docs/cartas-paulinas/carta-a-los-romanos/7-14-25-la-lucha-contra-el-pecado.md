@@ -1,3 +1,9 @@
+---
+description: >-
+  Pablo describe su lucha interior, pues quiere hacer el bien pero su naturaleza
+  pecaminosa lo esclaviza al mal, y solo Jesucristo puede librarlo.
+---
+
 # 7:14-25 La lucha contra el pecado
 
 _14 Por lo tanto, el problema no es con la ley, porque la ley es buena y espiritual. El problema está en mí, porque soy demasiado humano, un esclavo del pecado._

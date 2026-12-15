@@ -1,3 +1,9 @@
+---
+description: >-
+  Al morir con Cristo quedamos libres de la ley, como la viuda liberada de su
+  marido, y ahora servimos a Dios de un modo nuevo, en el Espíritu.
+---
+
 # 7:1-6 No más atados a la ley
 
 _1 Ahora bien, amados hermanos, ustedes que conocen la ley, ¿no saben que la ley se aplica solo mientras una persona está viva?_

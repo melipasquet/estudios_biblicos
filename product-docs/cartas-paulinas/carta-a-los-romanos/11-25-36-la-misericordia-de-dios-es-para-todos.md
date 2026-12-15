@@ -1,3 +1,9 @@
+---
+description: >-
+  El endurecimiento de Israel dura hasta que entren los gentiles, y luego todo
+  Israel será salvo, pues los dones de Dios son irrevocables.
+---
+
 # 11:25-36 La misericordia de Dios es para todos
 
 _25 Mis amados hermanos, quiero que entiendan este misterio para que no se vuelvan orgullosos de ustedes mismos. Parte del pueblo de Israel tiene el corazón endurecido, pero eso solo durará hasta que se complete el número de gentiles que aceptarán a Cristo._
