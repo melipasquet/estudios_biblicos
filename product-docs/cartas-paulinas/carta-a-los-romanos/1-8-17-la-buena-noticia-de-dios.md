@@ -30,7 +30,32 @@ _17 Esa Buena Noticia nos revela cómo Dios nos hace justos ante sus ojos, lo cu
 
 <summary>Notas de comentarios bíblicos</summary>
 
+{% stepper %}
+{% step %}
+### 1:8 Pablo agradece a Dios por la fe de los cristianos romanos
 
+*   1:8 Como los cristianos romanos se hallaban en el centro del poderío político del mundo occidental, eran sumamente visibles.
+
+    Por fortuna, su reputación era excelente; su fe sólida se daba a conocer en todo el mundo.
+
+    ¿Qué dice la gente cuando habla acerca de su congregación o denominación? ¿Son ciertos sus comentarios?
+
+    ¿Qué podría hacer usted para que noten otros aspectos? ¿Cuál es la mejor manera de que el público reconozca su fe?
+*   1:8 Hechos 2:10 dice que había personas de Roma entre los judíos presentes en el Día del Pentecostés.
+
+    Así que cuando regresaron a casa, ese fue el comienzo de la comunidad cristiana en Roma.
+
+    Más allá de eso, los orígenes de la iglesia en Roma son algo desconocidos, pero los cristianos continuamente migraron a Roma de todas partes del Imperio.
+
+    Aún así, a través de conocidos mutuos o a través de sus viajes, Pablo conocía a muchos de los cristianos en Roma por nombre porque los menciona en Romanos 16.
+{% endstep %}
+
+{% step %}
+###
+
+
+{% endstep %}
+{% endstepper %}
 
 </details>
 
