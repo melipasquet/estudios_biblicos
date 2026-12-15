@@ -1,0 +1,53 @@
+# 11:1-24 Misericordia de Dios con Israel
+
+_1 Entonces pregunto: ¿acaso Dios ha rechazado a su propio pueblo, la nación de Israel? ¡Por supuesto que no! Yo mismo soy israelita, descendiente de Abraham y miembro de la tribu de Benjamín. Oraciones a Dios_
+
+_2 No, Dios no ha rechazado a su propio pueblo, al cual eligió desde el principio. ¿Se dan cuenta de lo que dicen las Escrituras sobre el tema? El profeta Elías se quejó del pueblo de Israel ante Dios y dijo:_
+
+_3 «Señor, han matado a tus profetas y derribaron tus altares. Yo soy el único que queda con vida, y ahora me buscan para matarme a mí también»._
+
+_4 ¿Y recuerdan la respuesta de Dios? Él dijo: «¡No, tengo a siete mil más que nunca se han inclinado ante Baal!»._
+
+_5 Lo mismo sucede hoy, porque unos cuantos del pueblo de Israel han permanecido fieles por la gracia de Dios, es decir, por su bondad inmerecida al elegirlos;_
+
+_6 y como es mediante la bondad de Dios, entonces no es por medio de buenas acciones. Pues, en ese caso, la gracia de Dios no sería lo que realmente es: gratuita e inmerecida._
+
+_7 Así que la situación es la siguiente: la mayoría del pueblo de Israel no ha encontrado el favor de Dios que tanto busca. Unos cuantos sí lo han encontrado —los que Dios ha elegido—, pero el corazón de los demás fue endurecido._
+
+_8 Como dicen las Escrituras: «Dios los hizo caer en un sueño profundo. Hasta el día de hoy, les ha cerrado los ojos para que no vean y les ha tapado los oídos para que no oigan»._
+
+_9 También David dijo: «Que su mesa de abundancia se convierta en una trampa, en un engaño que los lleve a pensar que todo está bien. Que sus bendiciones los hagan tropezar, y que reciban su merecido._
+
+_Ver más_\
+_Descubrir Libros_\
+_Libros cristianos_\
+_Libros de la Biblia_\
+_10 Que sus ojos queden ciegos para que no puedan ver, y que la espalda se les encorve para siempre»._
+
+_11 ¿Acaso el pueblo de Dios tropezó y cayó sin posibilidad de recuperarse? ¡De ninguna manera! El pueblo fue desobediente, por eso Dios puso la salvación al alcance de los gentiles. Sin embargo, él quería que su propio pueblo sintiera celos y la reclamara para sí._
+
+_12 Ahora bien, si los gentiles fueron enriquecidos porque los israelitas rechazaron la oferta de salvación de Dios, imagínense cuánto más grande será la bendición para el mundo cuando ellos por fin la acepten._
+
+_13 Menciono todo lo anterior especialmente para ustedes, los gentiles. Dios me designó apóstol a los gentiles. Pongo énfasis en esto_
+
+_14 porque, de alguna manera, quiero hacer que los hijos de Israel sientan celos de lo que tienen ustedes, los gentiles, y entonces yo pueda salvar a algunos de ellos._
+
+_15 Pues, si el rechazo de ellos hizo que Dios ofreciera la salvación al resto del mundo, la aceptación de ellos será algo aún más maravilloso. ¡Será vida para los que estaban muertos!_
+
+_16 Y dado que Abraham y los otros patriarcas fueron santos, sus descendientes también serán santos, del mismo modo que toda la masa de pan es santa porque la porción que se da como ofrenda es santa. Pues, si las raíces del árbol son santas, las ramas también lo serán._
+
+_17 Algunas ramas del árbol de Abraham —algunos del pueblo de Israel— han sido arrancadas; y ustedes, los gentiles, que eran ramas de un olivo silvestre, fueron injertados. Así que ahora ustedes también reciben la bendición que Dios prometió a Abraham y a sus hijos, con lo cual comparten con ellos el alimento nutritivo que proviene de la raíz del olivo especial de Dios._
+
+_18 Así que no se jacten de haber sido injertados para reemplazar a las ramas que fueron arrancadas. Ustedes son solo una rama, no son la raíz._
+
+_19 Tal vez digas: «Bueno, esas ramas fueron arrancadas para darme lugar a mí»._
+
+_20 Es cierto, pero recuerda: esas ramas fueron arrancadas porque no creyeron en Cristo, y tú estás allí porque sí crees. Así que no te consideres tan importante, más bien teme lo que podría suceder._
+
+_21 Pues, si Dios no perdonó a las ramas originales, tampoco te perdonará a ti._
+
+_22 Fíjate en que Dios es bondadoso pero también es severo. Es severo con los que desobedecen, pero será bondadoso contigo si sigues confiando en su bondad. En cambio, si dejas de confiar, tú también serás arrancado por completo._
+
+_23 Y si el pueblo de Israel abandona su incredulidad, volverá a ser injertado, pues Dios tiene poder para volver a injertarlo en el árbol._
+
+_24 Tú, por naturaleza, eras una rama cortada de un olivo silvestre. Por lo tanto, si Dios estuvo dispuesto a ir en contra de la naturaleza al injertarte en un árbol cultivado, él estará mucho más dispuesto a injertar las ramas originales en el árbol al que pertenecen._

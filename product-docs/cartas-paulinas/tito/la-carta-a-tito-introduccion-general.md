@@ -20,9 +20,9 @@ Tito es la tercera de las **epístolas pastorales** (junto con 1 y 2 Timoteo) y 
 
 **Creta** es la isla más grande de Grecia y la quinta más grande del Mediterráneo, ubicada al sur del mar Egeo, marcando el límite entre el mundo griego y el norte de África. En la Antigüedad había sido la cuna de la **civilización minoica**, una de las culturas más antiguas y sofisticadas de Europa, pero para la época de Pablo era una provincia romana de reputación mixta: estratégicamente importante por su posición en las rutas marítimas, pero social y moralmente desprestigiada.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Los cretenses tenían **mala fama en todo el mundo antiguo**. Eran tan conocidos por su deshonestidad que los griegos acuñaron el verbo _krētízō_ ("cretizar"), que significaba directamente "mentir" o "engañar". Pablo mismo recoge esta reputación en la carta citando a un poeta cretense: "Los cretenses, siempre mentirosos, malas bestias, glotones ociosos" (1:12). La isla era conocida por una cultura de palabra poco confiable, hedonismo, pereza y codicia. Este trasfondo explica por qué Pablo insiste tanto en el **carácter íntegro** de los líderes y en las **buenas obras** como fruto visible de la fe: en una sociedad donde las palabras no valían nada, la conducta tenía que hablar.
 
