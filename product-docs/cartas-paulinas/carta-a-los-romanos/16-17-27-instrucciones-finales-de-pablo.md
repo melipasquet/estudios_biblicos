@@ -25,3 +25,35 @@ _25 Que toda la gloria sea para Dios, quien puede fortalecerlos tal como expresa
 _26 Pero ahora, tal como lo predijeron los profetas y el Dios eterno lo ha ordenado, ese mensaje se da a conocer a todos los gentiles en todas partes, para que ellos también puedan creer y obedecerlo a él._
 
 _27 Toda la gloria sea para el único sabio Dios eternamente por medio de Jesucristo. Amén._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

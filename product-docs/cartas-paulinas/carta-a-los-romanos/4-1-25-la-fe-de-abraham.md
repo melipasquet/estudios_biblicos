@@ -55,3 +55,35 @@ _23 Y el hecho de que Dios lo considerara justo no fue solo para beneficio de Ab
 _24 también para nuestro beneficio, porque nos asegura que Dios nos considerará justos a nosotros también si creemos en él, quien levantó de los muertos a Jesús nuestro Señor._
 
 _25 Él fue entregado a la muerte por causa de nuestros pecados, y resucitado para hacernos justos a los ojos de Dios._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

@@ -25,3 +25,35 @@ _19 Por uno solo que desobedeció a Dios, muchos pasaron a ser pecadores; pero p
 _20 La ley de Dios fue entregada para que toda la gente se diera cuenta de la magnitud de su pecado, pero mientras más pecaba la gente, más abundaba la gracia maravillosa de Dios._
 
 _21 Entonces, así como el pecado reinó sobre todos y los llevó a la muerte, ahora reina en cambio la gracia maravillosa de Dios, la cual nos pone en la relación correcta con él y nos da como resultado la vida eterna por medio de Jesucristo nuestro Señor._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

@@ -29,3 +29,35 @@ _18 «No tienen temor de Dios en absoluto»._
 _19 Obviamente, la ley se aplica a quienes fue entregada, porque su propósito es evitar que la gente tenga excusas y demostrar que todo el mundo es culpable delante de Dios._
 
 _20 Pues nadie llegará jamás a ser justo ante Dios por hacer lo que la ley manda. La ley sencillamente nos muestra lo pecadores que somos._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

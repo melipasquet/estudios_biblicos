@@ -39,3 +39,35 @@ _15 Y ustedes no han recibido un espíritu que los esclavice al miedo. En cambio
 _16 Pues su Espíritu se une a nuestro espíritu para confirmar que somos hijos de Dios._
 
 _17 Así que como somos sus hijos, también somos sus herederos. De hecho, somos herederos junto con Cristo de la gloria de Dios; pero si vamos a participar de su gloria, también debemos participar de su sufrimiento._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

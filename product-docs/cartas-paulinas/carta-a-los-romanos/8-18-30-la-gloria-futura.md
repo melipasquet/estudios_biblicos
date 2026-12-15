@@ -31,3 +31,35 @@ _28 Y sabemos que Dios hace que todas las cosas cooperen para el bien de quienes
 _29 Pues Dios conoció a los suyos de antemano y los eligió para que llegaran a ser como su Hijo, a fin de que su Hijo fuera el hijo mayor entre muchos hermanos._
 
 _30 Después de haberlos elegido, Dios los llamó para que se acercaran a él; y una vez que los llamó, los puso en la relación correcta con él; y luego de ponerlos en la relación correcta con él, les dio su gloria._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

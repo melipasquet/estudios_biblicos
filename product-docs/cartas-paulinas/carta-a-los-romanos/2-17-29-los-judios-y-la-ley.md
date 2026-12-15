@@ -31,3 +31,35 @@ _27 De hecho, los gentiles incircuncisos que cumplen la ley de Dios los condenar
 _28 Pues no se es un verdadero judío solo por haber nacido de padres judíos ni por haber pasado por la ceremonia de la circuncisión._
 
 _29 No, un verdadero judío es aquel que tiene el corazón recto a los ojos de Dios. La verdadera circuncisión no consiste meramente en obedecer la letra de la ley, sino que es un cambio en el corazón, producido por el Espíritu. Y una persona con un corazón transformado busca la aprobación de Dios, no la de la gente._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

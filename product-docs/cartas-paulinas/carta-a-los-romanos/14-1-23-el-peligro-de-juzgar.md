@@ -51,3 +51,35 @@ _21 Es mejor no comer carne ni beber vino ni hacer ninguna otra cosa que pudiera
 _22 Tal vez crees que no hay nada malo en lo que haces, pero mantenlo entre tú y Dios. Benditos son los que no se sienten culpables por hacer algo que han decidido que es correcto._
 
 _23 Pero si tienes dudas acerca de si debes o no comer algo en particular, entonces es pecado comerlo, pues no eres fiel a tus convicciones. Si haces algo que crees que está mal, pecas._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

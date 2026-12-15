@@ -27,3 +27,35 @@ _31 Pídanle que me libre de los que están en Judea que se niegan a obedecer a 
 _32 Entonces, por la voluntad de Dios, podré ir a verlos con un corazón alegre, y nos alentaremos unos a otros._
 
 _33 Y que Dios, quien nos da su paz, esté con todos ustedes. Amén._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

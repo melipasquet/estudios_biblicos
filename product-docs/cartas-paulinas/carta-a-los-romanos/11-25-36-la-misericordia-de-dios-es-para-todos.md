@@ -29,3 +29,35 @@ _34 Pues, ¿quién puede conocer los pensamientos del Señor? ¿Quién sabe lo s
 _35 ¿Y quién le ha entregado tanto para que él tenga que devolvérselo?_
 
 _36 Pues todas las cosas provienen de él y existen por su poder y son para su gloria. ¡A él sea toda la gloria por siempre! Amén._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

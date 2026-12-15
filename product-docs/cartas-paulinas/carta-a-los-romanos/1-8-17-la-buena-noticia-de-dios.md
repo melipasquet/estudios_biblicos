@@ -25,3 +25,35 @@ _15 Así que estoy ansioso por visitarlos también a ustedes, que están en Roma
 _16 Pues no me avergüenzo de la Buena Noticia acerca de Cristo, porque es poder de Dios en acción para salvar a todos los que creen, a los judíos primero y también a los gentiles._
 
 _17 Esa Buena Noticia nos revela cómo Dios nos hace justos ante sus ojos, lo cual se logra del principio al fin por medio de la fe. Como dicen las Escrituras: «Es por medio de la fe que el justo tiene vida»._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

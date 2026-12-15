@@ -39,3 +39,35 @@ _19 Vuelvo a preguntar: ¿entendió realmente el pueblo de Israel? Por supuesto 
 _20 Luego Isaías habló audazmente de parte de Dios y dijo: «Me encontraron personas que no me buscaban. Me mostré a los que no preguntaban por mí»._
 
 _21 Pero, con respecto a Israel, Dios dijo: «Todo el día les abrí mis brazos, pero ellos fueron desobedientes y rebeldes»._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

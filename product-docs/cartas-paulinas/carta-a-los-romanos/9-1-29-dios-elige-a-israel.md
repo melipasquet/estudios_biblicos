@@ -63,3 +63,35 @@ _27 Con respecto a Israel, el profeta Isaías clamó: «Aunque los hijos de Isra
 _28 Pues el Señor ejecutará su sentencia sobre la tierra sin demora y de manera terminante»._
 
 _29 Y lo mismo dijo Isaías en otro lugar: «Si el Señor de los Ejércitos Celestiales no hubiera perdonado la vida a unos cuantos de nuestros hijos, habríamos sido exterminados como Sodoma y destruidos como Gomorra»._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

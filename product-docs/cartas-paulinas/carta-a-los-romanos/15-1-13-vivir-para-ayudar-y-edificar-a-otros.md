@@ -31,3 +31,35 @@ _11 Y además: «Alaben al Señor, todos ustedes, los gentiles. Todos los pueblo
 _12 Y en otro lugar Isaías dijo: «El heredero del trono de David vendrá y reinará sobre los gentiles. Ellos pondrán su esperanza en él»._
 
 _13 Le pido a Dios, fuente de esperanza, que los llene completamente de alegría y paz, porque confían en él. Entonces rebosarán de una esperanza segura mediante el poder del Espíritu Santo._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

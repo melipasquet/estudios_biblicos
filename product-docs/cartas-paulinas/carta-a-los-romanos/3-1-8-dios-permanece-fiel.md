@@ -21,3 +21,35 @@ _6 ¡De ninguna manera! Si Dios no fuera completamente justo, ¿cómo tendría a
 _7 «Sin embargo —alguien podría seguir argumentando—, ¿por qué Dios me juzga como pecador si mi mentira realza su veracidad y le da más gloria a él?»._
 
 _8 Algunos incluso nos difaman asegurando que nosotros decimos: «¡Cuanto más pecamos, mejor!». Los que dicen tales cosas merecen ser condenados._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

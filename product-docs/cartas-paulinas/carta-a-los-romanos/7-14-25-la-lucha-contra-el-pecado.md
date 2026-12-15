@@ -29,3 +29,35 @@ _23 pero hay otro poder dentro de mí que está en guerra con mi mente. Ese pode
 _24 ¡Soy un pobre desgraciado! ¿Quién me libertará de esta vida dominada por el pecado y la muerte?_
 
 _25 ¡Gracias a Dios! La respuesta está en Jesucristo nuestro Señor. Así que ya ven: en mi mente de verdad quiero obedecer la ley de Dios, pero a causa de mi naturaleza pecaminosa, soy esclavo del pecado._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

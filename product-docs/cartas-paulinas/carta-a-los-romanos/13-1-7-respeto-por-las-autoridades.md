@@ -19,3 +19,35 @@ _5 Por eso tienes que someterte a ellas, no solo para evitar el castigo, sino pa
 _6 Por esas mismas razones, también paguen sus impuestos, pues los funcionarios de gobierno necesitan cobrar su sueldo. Ellos sirven a Dios con lo que hacen._
 
 _7 Ustedes den a cada uno lo que le deben: paguen los impuestos y demás aranceles a quien corresponda, y den respeto y honra a los que están en autoridad._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

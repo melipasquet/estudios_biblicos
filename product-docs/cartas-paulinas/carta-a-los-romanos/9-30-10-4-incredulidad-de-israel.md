@@ -21,3 +21,35 @@ _2 Yo sé que ellos tienen un gran entusiasmo por Dios, pero es un fervor mal en
 _3 Pues no entienden la forma en que Dios hace justas a las personas ante él. Se niegan a aceptar el modo de Dios y, en cambio, se aferran a su propio modo de hacerse justos ante él tratando de cumplir la ley._
 
 _4 Sin embargo, Cristo ya cumplió el propósito por el cual se entregó la ley. Como resultado, todos los que creen en él son hechos justos a los ojos de Dios._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

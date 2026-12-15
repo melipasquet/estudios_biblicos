@@ -38,3 +38,35 @@ _14 Aun los gentiles, quienes no cuentan con la ley escrita de Dios, muestran qu
 _15 Ellos demuestran que tienen la ley de Dios escrita en el corazón, porque su propia conciencia y sus propios pensamientos o los acusan o bien les indican que están haciendo lo correcto._
 
 _16 Y el mensaje que proclamo es que se acerca el día en que Dios juzgará, por medio de Cristo Jesús, la vida secreta de cada uno._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

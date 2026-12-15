@@ -47,3 +47,35 @@ _19 Queridos amigos, nunca tomen venganza. Dejen que se encargue la justa ira de
 _20 En cambio, «Si tus enemigos tienen hambre, dales de comer. Si tienen sed, dales de beber. Al hacer eso, amontonarás carbones encendidos de vergüenza sobre su cabeza»._
 
 _21 No dejen que el mal los venza, más bien venzan el mal haciendo el bien._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

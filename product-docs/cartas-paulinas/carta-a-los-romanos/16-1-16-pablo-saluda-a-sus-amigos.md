@@ -37,3 +37,35 @@ _14 Den mis saludos a Asíncrito, Flegonte, Hermas, Patrobas, Hermes y a los her
 _15 Saluden también a Filólogo, Julia, Nereo y su hermana, y a Olimpas y a todos los creyentes que se reúnen con ellos._
 
 _16 Salúdense unos a otros con un beso santo. Todas las iglesias de Cristo les envían saludos._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

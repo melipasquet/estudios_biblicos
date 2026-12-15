@@ -51,3 +51,35 @@ _21 ¿Y cuál fue la consecuencia? Que ahora están avergonzados de las cosas qu
 _22 pero ahora quedaron libres del poder del pecado y se han hecho esclavos de Dios. Ahora hacen las cosas que llevan a la santidad y que dan como resultado la vida eterna._
 
 _23 Pues la paga que deja el pecado es la muerte, pero el regalo que Dios da es la vida eterna por medio de Cristo Jesús nuestro Señor._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

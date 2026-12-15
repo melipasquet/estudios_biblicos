@@ -53,3 +53,35 @@ _22 Fíjate en que Dios es bondadoso pero también es severo. Es severo con los 
 _23 Y si el pueblo de Israel abandona su incredulidad, volverá a ser injertado, pues Dios tiene poder para volver a injertarlo en el árbol._
 
 _24 Tú, por naturaleza, eras una rama cortada de un olivo silvestre. Por lo tanto, si Dios estuvo dispuesto a ir en contra de la naturaleza al injertarte en un árbol cultivado, él estará mucho más dispuesto a injertar las ramas originales en el árbol al que pertenecen._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

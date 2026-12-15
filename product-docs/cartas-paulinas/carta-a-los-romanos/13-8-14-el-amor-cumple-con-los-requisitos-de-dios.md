@@ -19,3 +19,35 @@ _12 La noche ya casi llega a su fin; el día de la salvación amanecerá pronto.
 _13 Ya que nosotros pertenecemos al día, vivamos con decencia a la vista de todos. No participen en la oscuridad de las fiestas desenfrenadas y de las borracheras, ni vivan en promiscuidad sexual e inmoralidad, ni se metan en peleas, ni tengan envidia._
 
 _14 Más bien, vístanse con la presencia del Señor Jesucristo. Y no se permitan pensar en formas de complacer los malos deseos._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

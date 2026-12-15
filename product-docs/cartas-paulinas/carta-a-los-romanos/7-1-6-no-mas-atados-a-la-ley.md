@@ -17,3 +17,35 @@ _4 Por lo tanto, mis amados hermanos, la cuestión es la siguiente: ustedes muri
 _5 Cuando vivíamos controlados por nuestra vieja naturaleza, los deseos pecaminosos actuaban dentro de nosotros y la ley despertaba esos malos deseos que producían una cosecha de acciones pecaminosas, las cuales nos llevaban a la muerte._
 
 _6 Pero ahora fuimos liberados de la ley, porque morimos a ella y ya no estamos presos de su poder. Ahora podemos servir a Dios, no según el antiguo modo —que consistía en obedecer la letra de la ley— sino mediante uno nuevo, el de vivir en el Espíritu._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

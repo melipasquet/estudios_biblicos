@@ -27,3 +27,35 @@ _29 Después de todo, ¿acaso Dios es solo el Dios de los judíos? ¿No es tambi
 _30 Hay solo un Dios, y él hace justas a las personas —tanto a los judíos como a los gentiles— únicamente por medio de la fe._
 
 _31 Entonces, si hacemos énfasis en la fe, ¿eso significa que podemos olvidarnos de la ley? ¡Por supuesto que no! De hecho, solo cuando tenemos fe cumplimos verdaderamente la ley._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

@@ -23,3 +23,35 @@ _20 Mi gran aspiración siempre ha sido predicar la Buena Noticia donde nunca an
 _21 He seguido el plan que mencionan las Escrituras, donde dice: «Los que nunca se enteraron de él verán, y los que nunca oyeron de él entenderán»._
 
 _22 De hecho, mi visita a ustedes se demoró tanto precisamente porque estuve predicando en esos lugares._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

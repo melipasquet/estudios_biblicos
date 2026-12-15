@@ -27,3 +27,35 @@ _9 Entonces, ya que hemos sido hechos justos a los ojos de Dios por la sangre de
 _10 Pues, como nuestra amistad con Dios quedó restablecida por la muerte de su Hijo cuando todavía éramos sus enemigos, con toda seguridad seremos salvos por la vida de su Hijo._
 
 _11 Así que ahora podemos alegrarnos por nuestra nueva y maravillosa relación con Dios gracias a que nuestro Señor Jesucristo nos hizo amigos de Dios._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

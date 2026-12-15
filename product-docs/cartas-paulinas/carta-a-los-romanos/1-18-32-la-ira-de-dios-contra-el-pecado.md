@@ -36,3 +36,35 @@ _30 Son traidores, insolentes, arrogantes, fanfarrones y gente que odia a Dios. 
 _31 No quieren entrar en razón, no cumplen lo que prometen, son crueles y no tienen compasión._
 
 _32 Saben bien que la justicia de Dios exige que los que hacen esas cosas merecen morir; pero ellos igual las hacen. Peor aún, incitan a otros a que también las hagan._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>

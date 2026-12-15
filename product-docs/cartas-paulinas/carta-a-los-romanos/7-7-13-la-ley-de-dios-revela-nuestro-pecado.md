@@ -19,3 +19,35 @@ _11 El pecado se aprovechó de esos mandatos y me engañó; usó los mandatos pa
 _12 Sin embargo, la ley en sí misma es santa, y sus mandatos son santos, rectos y buenos._
 
 _13 ¿Pero cómo puede ser? ¿Acaso la ley, que es buena, provocó mi muerte? ¡Por supuesto que no! El pecado usó lo que era bueno a fin de lograr mi condena de muerte. Por eso, podemos ver qué terrible es el pecado. Se vale de los buenos mandatos de Dios para lograr sus propios fines malvados._
+
+<details>
+
+<summary>Notas de comentarios bíblicos</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de comprensión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Preguntas de reflexión</summary>
+
+
+
+</details>
+
+<details>
+
+<summary>Llamado a la acción</summary>
+
+
+
+</details>
