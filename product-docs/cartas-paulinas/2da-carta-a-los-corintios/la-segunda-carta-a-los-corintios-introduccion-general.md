@@ -87,3 +87,5 @@ La relación de Pablo con Corinto fue más compleja de lo que sugieren las dos c
 2da Corintios es la ventana más íntima que tenemos al corazón del apóstol. Mientras otras cartas nos muestran a Pablo el teólogo o Pablo el organizador, esta nos muestra a Pablo el hombre: herido pero resiliente, firme pero tierno, consciente de su fragilidad y precisamente por eso canal del poder de Dios. Su mensaje central —que la fuerza divina se perfecciona en la debilidad humana— es uno de los más liberadores de toda la Escritura, porque le quita al servicio cristiano la carga de aparentar fortaleza y lo reorienta hacia la dependencia de la gracia. Para cualquiera que haya servido con sensación de insuficiencia, esta carta es un bálsamo.
 
 </details>
+
+{% embed url="https://www.youtube.com/watch?v=jV7dTkYFym4" %}

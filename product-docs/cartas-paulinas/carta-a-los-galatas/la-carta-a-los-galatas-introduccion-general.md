@@ -93,3 +93,5 @@ La carta fue escrita probablemente desde **Antioquía de Siria** (o desde Éfeso
 Gálatas ha tenido un peso en la historia del cristianismo desproporcionado a su breve extensión. Fue la carta que Martín Lutero amaba por encima de todas —la llamó "mi Katharina von Bora", comparándola con su esposa—, porque en ella encontró articulada la doctrina de la justificación por fe que encendió la Reforma del siglo XVI. Es una carta escrita sin diplomacia, con el corazón en la mano, donde Pablo arriesga su reputación y sus relaciones para defender lo que considera innegociable: que somos salvos por la gracia de Dios mediante la fe, y no por nuestros propios méritos. Esa fuerza y esa urgencia hacen de Gálatas una lectura tan incómoda como liberadora.
 
 </details>
+
+{% embed url="https://www.youtube.com/watch?v=kMJLgLOWb3I" %}

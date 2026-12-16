@@ -95,3 +95,5 @@ La carta es entonces la respuesta ordenada de Pablo a ambas cosas: primero corri
 1ra Corintios es quizás la carta más **actual** de todas, porque los problemas de aquella iglesia —el partidismo en torno a líderes, la obsesión con el estatus y la sabiduría mundana, la confusión sobre la sexualidad, los conflictos legales entre hermanos, el mal uso de los dones, las divisiones sociales en la mesa común— son asombrosamente parecidos a los que enfrenta cualquier comunidad hoy. Pablo no responde con teoría abstracta, sino aplicando el evangelio de la cruz a cada situación concreta. Y en el medio de todo ese desorden, nos regaló dos de las cumbres literarias y espirituales de la Biblia: el himno al amor del capítulo 13 y el gran capítulo de la resurrección. Es la prueba de que la teología más alta y los problemas más terrenales no están separados.
 
 </details>
+
+{% embed url="https://www.youtube.com/watch?v=6f0kym4bUmE" %}
