@@ -1,6 +1,6 @@
 # 9:1-27 Pablo renuncia a sus derechos
 
-_1 ¿Acaso no soy tan libre como cualquier otro? ¿No soy apóstol? ¿No he visto a Jesús nuestro Señor con mis propios ojos? ¿No es gracias a mi trabajo que ustedes pertenecen al Señor? Testimonios Cristianos_
+_1 ¿Acaso no soy tan libre como cualquier otro? ¿No soy apóstol? ¿No he visto a Jesús nuestro Señor con mis propios ojos? ¿No es gracias a mi trabajo que ustedes pertenecen al Señor?_
 
 _2 Aunque otros piensen que no soy apóstol, ciertamente para ustedes lo soy. Ustedes mismos son la prueba de que soy apóstol del Señor._
 
@@ -22,7 +22,7 @@ _10 ¿No nos hablaba a nosotros en realidad? Claro que sí, se escribió para no
 
 _11 Ya que hemos plantado la semilla espiritual entre ustedes, ¿no tenemos derecho a cosechar el alimento y la bebida material?_
 
-_12 Si ustedes sostienen a otros que les predican, ¿no deberíamos tener nosotros aún mayor derecho a que nos sostengan? Pero nunca nos hemos valido de ese derecho. Preferiríamos soportar cualquier cosa antes que ser un obstáculo a la Buena Noticia acerca de Cristo. Testimonios Cristianos_
+_12 Si ustedes sostienen a otros que les predican, ¿no deberíamos tener nosotros aún mayor derecho a que nos sostengan? Pero nunca nos hemos valido de ese derecho. Preferiríamos soportar cualquier cosa antes que ser un obstáculo a la Buena Noticia acerca de Cristo._
 
 _13 ¿No se dan cuenta de que los que trabajan en el templo obtienen sus alimentos de las ofrendas que se llevan al templo? Y los que sirven en el altar reciben una porción de lo que se ofrece como sacrificio._
 
