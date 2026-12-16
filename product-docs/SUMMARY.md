@@ -112,10 +112,18 @@
 
 ## Getting Started
 
+```yaml
+hidden: true
+```
+
 * [Quickstart](getting-started/quickstart.md)
 * [Your first project](getting-started/your-first-project.md)
 
 ## Core concepts
+
+```yaml
+hidden: true
+```
 
 * [Core concepts](core-concepts/core-concepts.md)
 * [Workspaces and projects](core-concepts/workspaces-and-projects.md)
@@ -123,11 +131,19 @@
 
 ## Guides
 
+```yaml
+hidden: true
+```
+
 * [Guides](guides/guides.md)
 * [Custom domains](guides/custom-domains.md)
 * [Automations](guides/automations.md)
 
 ## Reference
+
+```yaml
+hidden: true
+```
 
 * [Reference](reference/reference.md)
 * [Configuration](reference/configuration.md)
