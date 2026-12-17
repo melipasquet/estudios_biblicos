@@ -29,3 +29,35 @@ _14 ¿No es obvio que es vergonzoso que un hombre tenga el cabello largo?_
 _15 ¿Acaso el cabello largo no es el orgullo y la alegría de la mujer? Pues se le dio para que se cubra._
 
 _16 Pero si alguien quiere discutir este tema, simplemente digo que no tenemos otra costumbre más que esa, y tampoco la tienen las demás iglesias de Dios._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

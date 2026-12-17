@@ -53,3 +53,35 @@ _25 Todos los atletas se entrenan con disciplina. Lo hacen para ganar un premio 
 _26 Por eso yo corro cada paso con propósito. No solo doy golpes al aire._
 
 _27 Disciplino mi cuerpo como lo hace un atleta, lo entreno para que haga lo que debe hacer. De lo contrario, temo que, después de predicarles a otros, yo mismo quede descalificado._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

@@ -31,3 +31,35 @@ _14 pero los que no son espirituales no pueden recibir esas verdades de parte de
 _15 Los que son espirituales pueden evaluar todas las cosas, pero ellos mismos no pueden ser evaluados por otros._
 
 _16 Pues, «¿Quién puede conocer los pensamientos del Señor? ¿Quién sabe lo suficiente para enseñarle a él?». Pero nosotros entendemos estas cosas porque tenemos la mente de Cristo._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

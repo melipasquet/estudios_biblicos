@@ -21,3 +21,35 @@ _9 Pues soy el más insignificante de todos los apóstoles. De hecho, ni siquier
 _10 Sin embargo, lo que ahora soy, todo se debe a que Dios derramó su favor especial sobre mí, y no sin resultados. Pues he trabajado mucho más que cualquiera de los otros apóstoles; pero no fui yo sino Dios quien obraba a través de mí por su gracia._
 
 _11 Así que no importa si predico yo o predican ellos, porque todos predicamos el mismo mensaje que ustedes ya han creído._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

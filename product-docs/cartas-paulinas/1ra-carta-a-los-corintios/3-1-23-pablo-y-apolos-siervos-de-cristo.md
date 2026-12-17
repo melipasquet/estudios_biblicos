@@ -45,3 +45,35 @@ _21 Así que no se jacten de seguir a un líder humano en particular. Pues a ust
 _22 ya sea Pablo o Apolos o Pedro, o el mundo, o la vida y la muerte, o el presente y el futuro. Todo les pertenece a ustedes,_
 
 _23 y ustedes pertenecen a Cristo, y Cristo pertenece a Dios._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

@@ -17,3 +17,35 @@ _18 ¡Huyan del pecado sexual! Ningún otro pecado afecta tanto el cuerpo como e
 _19 ¿No se dan cuenta de que su cuerpo es el templo del Espíritu Santo, quien vive en ustedes y les fue dado por Dios? Ustedes no se pertenecen a sí mismos,_
 
 _20 porque Dios los compró a un alto precio. Por lo tanto, honren a Dios con su cuerpo._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

@@ -15,3 +15,35 @@ _15 porque ahora nadie puede decir que fue bautizado en mi nombre._
 _16 (Ah, sí, también bauticé a los de la casa de Estéfanas, pero no recuerdo haber bautizado a nadie más)._
 
 _17 Pues Cristo no me envió a bautizar sino a predicar la Buena Noticia, y no con palabras ingeniosas, por temor a que la cruz de Cristo perdiera su poder._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

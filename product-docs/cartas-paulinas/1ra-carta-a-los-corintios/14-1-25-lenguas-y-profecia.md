@@ -49,3 +49,35 @@ _23 Aun así, si los incrédulos o la gente que no entiende esas cosas entran en
 _24 pero si todos ustedes están profetizando, y los incrédulos o la gente que no entiende esas cosas entran en la reunión, serán convencidos de pecado y juzgados por lo que ustedes dicen._
 
 _25 Al escuchar, sus pensamientos secretos quedarán al descubierto y caerán de rodillas y adorarán a Dios declarando: «En verdad, Dios está aquí entre ustedes»._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

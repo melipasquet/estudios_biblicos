@@ -67,3 +67,35 @@ _32 No ofendan a los judíos ni a los gentiles ni a la iglesia de Dios._
 _33 Yo también trato de complacer a todos en todo lo que hago. No hago solo lo que es mejor para mí; hago lo que es mejor para otros a fin de que muchos sean salvos._
 
 _1 Y ustedes deberían imitarme a mí, así como yo imito a Cristo._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

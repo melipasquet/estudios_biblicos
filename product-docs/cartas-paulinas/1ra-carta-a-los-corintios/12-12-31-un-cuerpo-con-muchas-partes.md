@@ -39,3 +39,35 @@ _29 ¿Acaso somos todos apóstoles? ¿Somos todos profetas? ¿Somos todos maestr
 _30 ¿Tenemos todos el don de sanidad? ¿Tenemos todos la capacidad de hablar en idiomas desconocidos? ¿Tenemos todos la capacidad de interpretar idiomas desconocidos? ¡Por supuesto que no!_
 
 _31 Por lo tanto, ustedes deberían desear encarecidamente los dones que son de más ayuda. Pero ahora déjenme mostrarles una manera de vida que supera a todas las demás._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

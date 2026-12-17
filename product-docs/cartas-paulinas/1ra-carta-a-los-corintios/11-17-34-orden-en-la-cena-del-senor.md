@@ -35,3 +35,35 @@ _32 Sin embargo, cuando el Señor nos juzga, nos está disciplinando para que no
 _33 Así que, mis amados hermanos, cuando se reúnan para la Cena del Señor, espérense unos a otros._
 
 _34 Si de veras tienen hambre, que cada uno coma en su casa, a fin de no traer juicio sobre ustedes mismos cuando se reúnan. Les daré instrucciones sobre los demás asuntos después de mi llegada._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

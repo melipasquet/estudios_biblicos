@@ -25,3 +25,35 @@ _11 Cuando yo era niño, hablaba, pensaba y razonaba como un niño; pero cuando 
 _12 Ahora vemos todo de manera imperfecta, como reflejos desconcertantes, pero luego veremos todo con perfecta claridad. Todo lo que ahora conozco es parcial e incompleto, pero luego conoceré todo por completo, tal como Dios ya me conoce a mí completamente._
 
 _13 Tres cosas durarán para siempre: la fe, la esperanza y el amor; y la mayor de las tres es el amor._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

@@ -21,3 +21,35 @@ _9 A otro el mismo Espíritu le da gran fe y a alguien más ese único Espíritu
 _10 A uno le da el poder para hacer milagros y a otro, la capacidad de profetizar. A alguien más le da la capacidad de discernir si un mensaje es del Espíritu de Dios o de otro espíritu. Todavía a otro se le da la capacidad de hablar en idiomas desconocidos, mientras que a otro se le da la capacidad de interpretar lo que se está diciendo._
 
 _11 Es el mismo y único Espíritu quien distribuye todos esos dones. Solamente él decide qué don cada uno debe tener._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

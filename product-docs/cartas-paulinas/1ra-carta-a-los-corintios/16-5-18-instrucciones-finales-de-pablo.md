@@ -27,3 +27,35 @@ _16 que se sometan a ellos y a otros como ellos, que sirven con tanta devoción.
 _17 Estoy muy contento de que Estéfanas, Fortunato y Acaico hayan llegado. Ellos me han dado la ayuda que ustedes no pudieron darme al no estar aquí._
 
 _18 Ellos también han sido de mucho aliento para mí como lo fueron para ustedes. Muéstrenles agradecimiento a todos los que sirven así de bien._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

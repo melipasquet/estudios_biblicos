@@ -79,3 +79,35 @@ _38 Así que el que se casa con su prometida hace bien, y el que no se casa hace
 _39 Una esposa está ligada a su esposo mientras el esposo vive. Si su esposo muere, ella queda libre para casarse con quien quiera, pero solamente si ese hombre ama al Señor._
 
 _40 Sin embargo, en mi opinión, sería mejor para ella no volver a casarse, y pienso que, al decirles esto, les doy consejo del Espíritu de Dios._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

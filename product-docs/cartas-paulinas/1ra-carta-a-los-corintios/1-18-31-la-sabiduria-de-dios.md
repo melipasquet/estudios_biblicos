@@ -27,3 +27,35 @@ _29 Como resultado, nadie puede jamás jactarse en presencia de Dios._
 _30 Dios los ha unido a ustedes con Cristo Jesús. Dios hizo que él fuera la sabiduría misma para nuestro beneficio. Cristo nos hizo justos ante Dios; nos hizo puros y santos y nos liberó del pecado._
 
 _31 Por lo tanto, como dicen las Escrituras: «Si alguien quiere jactarse, que se jacte solamente del Señor»._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

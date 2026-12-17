@@ -47,3 +47,35 @@ _56 Pues el pecado es el aguijón que termina en muerte, y la ley le da al pecad
 _57 ¡Pero gracias a Dios! Él nos da la victoria sobre el pecado y la muerte por medio de nuestro Señor Jesucristo._
 
 _58 Por lo tanto, mis amados hermanos, permanezcan fuertes y constantes. Trabajen siempre para el Señor con entusiasmo, porque ustedes saben que nada de lo que hacen para el Señor es inútil._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

@@ -21,3 +21,35 @@ _9 ¿No se dan cuenta de que los que hacen lo malo no heredarán el reino de Dio
 _10 o son ladrones o avaros o borrachos o insultan o estafan a la gente: ninguno de esos heredará el reino de Dios._
 
 _11 Algunos de ustedes antes eran así; pero fueron limpiados; fueron hechos santos; fueron hechos justos ante Dios al invocar el nombre del Señor Jesucristo y por el Espíritu de nuestro Dios._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

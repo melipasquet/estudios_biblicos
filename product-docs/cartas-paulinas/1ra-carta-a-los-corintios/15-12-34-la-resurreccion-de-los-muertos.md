@@ -45,3 +45,35 @@ _32 ¿Y qué valor hubo en luchar contra las fieras salvajes —esa gente de Éf
 _33 No se dejen engañar por los que dicen semejantes cosas, porque «las malas compañías corrompen el buen carácter»._
 
 _34 Piensen bien sobre lo que es correcto y dejen de pecar. Pues para su vergüenza les digo que algunos de ustedes no conocen a Dios en absoluto._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

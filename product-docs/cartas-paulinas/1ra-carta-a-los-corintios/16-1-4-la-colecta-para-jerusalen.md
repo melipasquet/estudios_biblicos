@@ -7,3 +7,35 @@ _2 El primer día de cada semana, cada uno debería separar una parte del dinero
 _3 Cuando yo vaya, escribiré cartas de recomendación para los mensajeros que ustedes escojan como encargados de entregar su ofrenda en Jerusalén;_
 
 _4 y si parece oportuno que yo también vaya, ellos pueden viajar conmigo._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

@@ -41,3 +41,35 @@ _19 Pero iré —y pronto— si el Señor me lo permite, y entonces comprobaré 
 _20 Pues el reino de Dios no consiste en las muchas palabras sino en vivir por el poder de Dios._
 
 _21 ¿Qué prefieren? ¿Que llegue con una vara para castigarlos o que vaya con amor y un espíritu amable?_
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

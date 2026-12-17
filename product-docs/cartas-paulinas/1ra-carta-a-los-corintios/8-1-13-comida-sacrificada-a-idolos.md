@@ -25,3 +25,35 @@ _11 Así que a causa de tu conocimiento superior, se destruirá un creyente déb
 _12 Cuando ustedes pecan contra otros creyentes al alentarlos a hacer algo que para ellos está mal, pecan contra Cristo._
 
 _13 Por lo tanto, si lo que como hace que otro creyente peque, nunca más comeré carne mientras viva, porque no quiero hacer que otro creyente tropiece._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

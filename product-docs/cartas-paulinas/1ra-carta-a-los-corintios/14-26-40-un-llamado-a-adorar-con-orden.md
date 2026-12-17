@@ -29,3 +29,35 @@ _38 pero si no lo reconoce, él tampoco será reconocido._
 _39 Por lo tanto, mis amados hermanos, con todo corazón deseen profetizar y no prohíban que se hable en lenguas;_
 
 _40 pero asegúrense de que todo se haga de forma apropiada y con orden._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>

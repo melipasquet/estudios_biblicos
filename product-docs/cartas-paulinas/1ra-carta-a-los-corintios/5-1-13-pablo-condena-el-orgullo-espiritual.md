@@ -25,3 +25,35 @@ _11 Lo que quise decir es: no se relacionen con ninguno que afirma ser creyente 
 _12 No es mi deber juzgar a los de afuera, pero sí es responsabilidad de ustedes juzgar a los que son de la iglesia y están en pecado._
 
 _13 Dios juzgará a los de afuera; pero como dicen las Escrituras: «Quiten al malvado de entre ustedes»._
+
+<details>
+
+<summary><strong>Notas de comentarios bíblicos</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de comprensión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Preguntas de reflexión</strong></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><strong>Llamado a la acción</strong></summary>
+
+
+
+</details>
