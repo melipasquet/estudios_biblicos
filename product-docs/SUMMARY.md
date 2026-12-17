@@ -69,6 +69,7 @@
   * [16:19-24 Saludos finales de Pablo](cartas-paulinas/1ra-carta-a-los-corintios/16-19-24-saludos-finales-de-pablo.md)
 * [2da Carta a los Corintios](cartas-paulinas/2da-carta-a-los-corintios/README.md)
   * [La Segunda Carta a los Corintios: Introducción General](cartas-paulinas/2da-carta-a-los-corintios/la-segunda-carta-a-los-corintios-introduccion-general.md)
+  * [Page 1](cartas-paulinas/2da-carta-a-los-corintios/page-1.md)
 * [Carta a los Gálatas](cartas-paulinas/carta-a-los-galatas/README.md)
   * [La Carta a los Gálatas: Introducción General](cartas-paulinas/carta-a-los-galatas/la-carta-a-los-galatas-introduccion-general.md)
 * [Carta a los Efesios](cartas-paulinas/carta-a-los-efesios/README.md)
